@@ -1,0 +1,758 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src https://vmndeweglsuvtgouybft.supabase.co; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data: blob:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#eb172e">
+<title>Flex Edu — o‘quv markaz</title>
+<link rel="icon" href="data:image/png;base64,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">
+<style>
+:root{--navy:#3a1017;--navy2:#5a1520;--red:#d5122a;--logo:#eb172e;--red-soft:#ffe6e9;--bg:#fbf1f2;--card:#fff;--ink:#1c0f12;--muted:#5d474c;--line:#eed9dd;--green:#0b6b4b;--green-soft:#dcf5ea;--amber:#85500a;--amber-soft:#ffefd0;--blue:#b30f23;--blue-soft:#ffe9ec;
+--glass:rgba(255,255,255,.66);--edge:rgba(255,255,255,.95);--shadow:0 10px 34px rgba(128,18,34,.10),inset 0 1px 0 #fff,inset 0 -1px 0 rgba(235,23,46,.07);--blur:blur(22px) saturate(180%)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:var(--ink);background:var(--bg);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased;color-scheme:light}
+body:before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(38vmax 38vmax at 8% 6%,rgba(235,23,46,.34),transparent 65%),radial-gradient(34vmax 34vmax at 94% 18%,rgba(255,122,110,.34),transparent 66%),radial-gradient(44vmax 44vmax at 72% 102%,rgba(235,23,46,.24),transparent 66%),radial-gradient(30vmax 30vmax at 18% 92%,rgba(255,180,120,.30),transparent 66%),#fbf1f2}
+button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}a{color:var(--blue);font-weight:600}
+.hidden{display:none!important}
+.card,.stat,.side,.top,.modal{background:var(--glass);border:1px solid var(--edge);box-shadow:var(--shadow);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur)}
+.card{border-radius:20px;padding:18px;margin-bottom:14px}
+.card:has(.full){-webkit-backdrop-filter:none;backdrop-filter:none}
+/* kirish */
+.login{min-height:100vh;display:grid;place-items:center;padding:16px}
+.login .card{width:min(440px,100%);padding:30px;border-radius:30px;margin:0;background:rgba(255,255,255,.6)}
+.plaque{background:linear-gradient(160deg,#fff,#fff6f7);border:1px solid #fff;border-radius:22px;padding:22px 26px;margin-bottom:20px;box-shadow:0 14px 34px rgba(213,18,42,.18),inset 0 -3px 0 rgba(235,23,46,.10)}
+.plaque img{display:block;width:100%;max-width:270px;margin:0 auto;filter:drop-shadow(0 4px 8px rgba(235,23,46,.22))}
+.login h1{text-align:center;font-size:25px}.login .sub{text-align:center;color:var(--muted);margin:2px 0 6px}
+.roles{display:flex;gap:4px;background:rgba(235,23,46,.08);padding:4px;border-radius:14px;margin:14px 0 18px}
+.roles button{flex:1;border:0;background:none;padding:11px;border-radius:11px;color:var(--muted);font-weight:700}
+.roles .on{background:#fff;color:var(--red);box-shadow:0 3px 12px rgba(128,18,34,.14)}
+.err{color:var(--red);min-height:22px;font-size:14px;font-weight:600}
+.login input{height:48px}.login .btn.p{height:50px;font-size:16px}
+.pass-wrap{position:relative;margin:3px 0 0}.pass-wrap input{width:100%;padding-right:48px}
+.pass-toggle{position:absolute;right:6px;top:6px;width:36px;height:36px;border:0;border-radius:10px;background:transparent;color:var(--muted);display:grid;place-items:center}
+/* qobiq */
+.shell{display:grid;grid-template-columns:256px minmax(0,1fr);min-height:100vh}
+.side{position:sticky;top:10px;height:calc(100vh - 20px);margin:10px 0 10px 10px;border-radius:24px;padding:12px 10px;overflow:auto}
+.brand{background:#fff;border-radius:16px;padding:12px 16px;margin-bottom:10px;box-shadow:0 6px 18px rgba(213,18,42,.13)}.brand img{display:block;width:100%}
+.who{display:flex;gap:10px;align-items:center;background:var(--red-soft);border-radius:14px;padding:10px 12px}
+.who .av{width:38px;height:38px;flex:none;border-radius:12px;display:grid;place-items:center;background:linear-gradient(145deg,#f4374b,#c20d23);color:#fff;font-weight:800}
+.who .muted{font-size:13px}
+.side h6{margin:16px 12px 4px;font-size:11.5px;letter-spacing:.07em;color:#8a5a63;text-transform:uppercase}
+.side button{display:flex;gap:10px;align-items:center;width:100%;border:0;background:none;text-align:left;padding:9px 12px;border-radius:12px;font-weight:550}
+.side button:hover{background:rgba(235,23,46,.08)}
+.side button.on{background:linear-gradient(145deg,#e8253b,#bd0c21);color:#fff;font-weight:700;box-shadow:0 6px 16px rgba(213,18,42,.32),inset 0 1px 0 rgba(255,255,255,.35)}
+.side .n{margin-left:auto;background:var(--red);color:#fff;border-radius:99px;min-width:22px;text-align:center;padding:0 6px;font-size:12px;font-weight:700}
+.side button.on .n{background:#fff;color:var(--red)}
+.top{display:flex;gap:10px;align-items:center;border-radius:18px;margin:10px 10px 0;padding:9px 16px;position:sticky;top:10px;z-index:5;background:rgba(255,255,255,.74)}
+.top img{height:28px}.top b{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.burger{display:none}
+.bell{position:relative;width:42px;height:40px;padding:0;display:grid;place-items:center}
+.bell i{position:absolute;top:-6px;right:-6px;min-width:20px;height:20px;border-radius:99px;background:var(--red);color:#fff;font:700 12px/20px system-ui;font-style:normal;padding:0 5px}
+.bell.ring svg{animation:ring 1s ease 3;color:var(--red)}
+@keyframes ring{0%,100%{transform:rotate(0)}20%{transform:rotate(16deg)}40%{transform:rotate(-13deg)}60%{transform:rotate(8deg)}80%{transform:rotate(-4deg)}}
+main{padding:20px 18px;max-width:1440px}
+h1{font-size:26px;margin:0;letter-spacing:-.03em}h2{font-size:17px;margin:0 0 10px}h3{font-size:15px;margin:0 0 6px}
+.head{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;margin-bottom:16px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.stats{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:10px;margin-bottom:14px}
+.stat{border-radius:18px;padding:15px 16px;text-align:left}
+.stat b{display:block;font-size:25px;letter-spacing:-.03em;color:var(--red)}.stat span{color:var(--muted);font-size:13.5px;font-weight:600}
+button.stat.on{border-color:var(--logo);background:var(--red-soft)}
+.btn{display:inline-block;border:1px solid var(--line);background:rgba(255,255,255,.85);border-radius:12px;padding:8px 15px;font-weight:650;text-decoration:none;color:var(--ink);box-shadow:inset 0 1px 0 #fff;transition:box-shadow .15s,transform .1s}
+.btn:hover{box-shadow:0 5px 14px rgba(128,18,34,.14)}.btn:active{transform:scale(.97)}
+.btn.p,.btn.on{background:linear-gradient(145deg,#e8253b,#bd0c21);border-color:#c20d23;color:#fff;box-shadow:0 6px 16px rgba(213,18,42,.28),inset 0 1px 0 rgba(255,255,255,.35)}
+.btn.g{background:var(--green);border-color:var(--green);color:#fff}.btn.d{color:var(--red)}
+.btn.s{padding:4px 10px;font-size:13px;border-radius:9px}
+input,select,textarea{border:1px solid #dfc3c8;border-radius:12px;background:rgba(255,255,255,.92);padding:9px 12px;max-width:100%}
+input::placeholder,textarea::placeholder{color:#8b7277}
+input[type=checkbox]{accent-color:var(--red)}
+input:focus,select:focus,textarea:focus,button:focus-visible{outline:3px solid rgba(235,23,46,.38);outline-offset:1px}
+.tw{overflow:auto;border-radius:14px}table{width:100%;border-collapse:collapse;background:rgba(255,255,255,.7)}
+th{text-align:left;font-size:12.5px;color:#7d2b37;background:var(--red-soft)}
+th,td{padding:11px 12px;border-bottom:1px solid var(--line);white-space:nowrap;vertical-align:middle}
+.pill{display:inline-block;border-radius:99px;padding:2px 10px;font-size:12.5px;font-weight:700;background:#f4e9eb;color:#5a2630}
+.pill.r{background:var(--logo);color:#fff}.pill.g{background:var(--green-soft);color:var(--green)}.pill.a{background:var(--amber-soft);color:var(--amber)}
+.muted{color:var(--muted)}.empty{text-align:center;color:var(--muted);padding:28px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}.cards .card{margin:0}
+.kanban{display:flex;gap:10px;overflow:auto;align-items:flex-start;padding-bottom:8px}.kanban>div{min-width:250px;background:rgba(255,255,255,.5);border:1px solid #fff;border-radius:18px;padding:10px}.kanban .card{padding:12px;margin:8px 0 0}
+.scheduleHero{background:linear-gradient(120deg,rgba(235,23,46,.94),rgba(172,9,30,.94));color:#fff}.scheduleHero .pill{background:#fff;color:var(--red)}.scheduleHero p{margin-bottom:0}
+.sch td,.sch th{border:1px solid var(--line);vertical-align:top;white-space:normal;min-width:136px}.sch thead th{background:var(--red);color:#fff;text-align:center}.sch td{height:84px}
+.les{border-left:4px solid var(--red);background:#fff;border-radius:10px;padding:7px 9px;margin-bottom:4px;box-shadow:0 3px 10px rgba(128,18,34,.10)}
+.full{position:fixed;inset:0;z-index:20;background:#fff8f9;overflow:auto;margin:0}.scheduleFull{padding:20px}.scheduleFull>.btn{margin-bottom:12px}
+.chat{display:grid;grid-template-columns:280px minmax(0,1fr);gap:12px}
+.list{max-height:62vh;overflow:auto;margin-top:8px}.list button{display:block;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);background:none;padding:10px;border-radius:12px}.list button.on{background:var(--red-soft)}
+.list .pill{float:right}
+.msgs{height:50vh;overflow:auto;display:flex;flex-direction:column;gap:8px;padding:8px 4px;margin-bottom:10px}
+.msg{max-width:80%;align-self:flex-start;background:#fff;border:1px solid var(--line);border-radius:18px 18px 18px 6px;padding:9px 13px;white-space:pre-wrap;overflow-wrap:anywhere}
+.msg.me{align-self:flex-end;background:linear-gradient(145deg,#e0223a,#bd0c21);border-color:#bd0c21;color:#fff;border-radius:18px 18px 6px 18px}
+.msg small{display:block;font-size:12px;opacity:.82}
+.alert{border:2px solid var(--logo);background:rgba(255,255,255,.88);display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.contact{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}.contact b.tel{display:block;font-size:22px;color:var(--red);white-space:nowrap}
+.bars{display:flex;gap:14px;align-items:flex-end;height:180px}.bars>div{flex:1;text-align:center}.bars i{display:inline-block;width:38%;max-width:34px;border-radius:8px 8px 0 0;background:var(--green);margin:0 1px;vertical-align:bottom}.bars i+i{background:var(--logo)}
+.score{width:31px;height:31px;border:1px solid var(--line);background:#fff;border-radius:9px;margin:1px}.score.on{background:var(--red);border-color:var(--red);color:#fff;font-weight:700}
+.att{font-size:13px;text-align:center}.att td,.att th{padding:6px;text-align:center}.att td:first-child{text-align:left}
+.back{position:fixed;inset:0;background:rgba(58,10,18,.42);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);z-index:30;display:grid;place-items:center;padding:14px}
+.modal{background:rgba(255,255,255,.93);border-radius:26px;padding:22px;width:min(480px,100%);max-height:92vh;overflow:auto}
+.f{display:block;margin-bottom:12px;font-weight:650;font-size:14px}.f>input,.f>select,.f>textarea{display:block;width:100%;margin-top:4px;font-weight:400}
+.checks{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}.checks label{border:1px solid var(--line);background:#fff;border-radius:10px;padding:6px 10px;font-weight:500}
+#toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);z-index:50;background:var(--green);color:#fff;padding:10px 20px;border-radius:99px;font-weight:650;max-width:92vw;width:max-content;box-shadow:0 10px 30px #0003}#toast.err{background:var(--red)}#toast:empty{display:none}
+@media(max-width:820px){.shell{grid-template-columns:minmax(0,1fr)}.shell>div{min-width:0}.side{position:fixed;z-index:15;width:264px;top:0;height:100%;margin:0;border-radius:0 24px 24px 0;left:-280px;transition:left .2s;background:rgba(255,255,255,.96)}.side.open{left:0;box-shadow:0 0 0 100vmax rgba(58,10,18,.45)}.burger{display:inline-block}.chat{grid-template-columns:1fr}.list{max-height:210px}main{padding:14px 10px}.login .card{padding:20px}}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.card,.stat,.side,.top,.modal{background:rgba(255,255,255,.95)}}
+@media(prefers-reduced-transparency:reduce){.card,.stat,.side,.top,.modal{background:#fff;-webkit-backdrop-filter:none;backdrop-filter:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<div class="login" id="login"><form class="card" id="loginForm">
+<div class="plaque"><img data-logo alt="Flex Edu"></div><h1>Xush kelibsiz</h1><p class="sub">Kabinetga kirish</p>
+<div class="roles"><button type="button" class="on" data-role="teacher">O‘qituvchi</button><button type="button" data-role="parent">Ota-ona</button></div>
+<label class="f" id="userLabel" for="user">Login</label><input id="user" autocomplete="username" required style="width:100%;margin:-8px 0 12px">
+<label class="f" id="passLabel" for="pass" style="margin-bottom:0">Parol</label><div class="pass-wrap"><input id="pass" type="password" autocomplete="current-password" required><button class="pass-toggle" type="button" id="showPass" aria-label="Parolni ko‘rsatish" aria-pressed="false"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></button></div>
+<div class="err" id="loginErr" role="alert"></div>
+<button class="btn p" style="width:100%">Kirish</button>
+</form></div>
+<div class="shell hidden" id="app"><nav class="side" id="side"></nav><div>
+<header class="top"><button class="btn burger" data-a="burger" aria-label="Menyu">☰</button><b id="title">Flex Edu</b><button class="btn bell hidden" id="bell" data-a="bell" aria-label="Xabarlar"></button><img data-logo alt="Flex Edu"></header>
+<main id="main"></main></div></div>
+<div id="modal"></div><div id="toast" role="status"></div>
+<script>
+const LOGO="data:image/png;base64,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";
+'use strict';
+const SUPABASE_URL='https://vmndeweglsuvtgouybft.supabase.co';
+const SUPABASE_KEY='sb_publishable_EdtcFAO51MemIQ67ZLqGlA_pE4MHfMO'; // ochiq (publishable) kalit
+/* ---------- parol xeshi (bazadagi private.hash_pass bilan bir xil) ---------- */
+function sha256(s){
+  const K=[],H=[],r=(v,n)=>v>>>n|v<<32-n;
+  for(let n=2,c=0;c<64;n++){let p=true;for(let i=2;i*i<=n;i++)if(n%i===0){p=false;break}if(p){if(c<8)H[c]=(Math.sqrt(n)%1*2**32)|0;K[c++]=(Math.cbrt(n)%1*2**32)|0}}
+  const b=Array.from(new TextEncoder().encode(s)),len=b.length*8;b.push(128);
+  while(b.length%64!==56)b.push(0);
+  for(let i=7;i>=0;i--)b.push(Math.floor(len/2**(8*i))&255);
+  for(let o=0;o<b.length;o+=64){
+    const w=[];
+    for(let i=0;i<64;i++)w[i]=i<16?(b[o+4*i]<<24|b[o+4*i+1]<<16|b[o+4*i+2]<<8|b[o+4*i+3]):(w[i-16]+(r(w[i-15],7)^r(w[i-15],18)^w[i-15]>>>3)+w[i-7]+(r(w[i-2],17)^r(w[i-2],19)^w[i-2]>>>10))|0;
+    let [a,c,d,e,f,g,h,j]=H;
+    for(let i=0;i<64;i++){const t1=(j+(r(f,6)^r(f,11)^r(f,25))+(f&g^~f&h)+K[i]+w[i])|0,t2=((r(a,2)^r(a,13)^r(a,22))+(a&c^a&d^c&d))|0;j=h;h=g;g=f;f=(e+t1)|0;e=d;d=c;c=a;a=(t1+t2)|0}
+    [a,c,d,e,f,g,h,j].forEach((v,i)=>H[i]=(H[i]+v)|0);
+  }
+  return H.map(v=>(v>>>0).toString(16).padStart(8,'0')).join('');
+}
+function creds(p){const salt=Array.from(crypto.getRandomValues(new Uint8Array(16)),v=>v.toString(16).padStart(2,'0')).join('');let x=sha256(salt+p);for(let i=0;i<3000;i++)x=sha256(x+salt);return{salt,hash:x}}
+/* ---------- holat ---------- */
+const ARR=['leads','expenses','income','holidays','news','feedback','messages','settings'];
+const empty=()=>Object.fromEntries([...['stages','teachers','accountants','students','groups','exams','deleted','left',...ARR].map(k=>[k,[]]),['records',{}],['grades',{}],['payments',{}],['notifications',{}]]);
+let db=empty(),me=null,token=null,base=new Map(),queue=Promise.resolve(),pending=0,extra=null;
+let S={},page='',role='teacher';
+const TEACHER={name:'Fayzullo ustoz',tel:'+998 93 871 76 60'};
+const contactCard=()=>`<div class="card contact"><div><span class="muted">${TEACHER.name} bilan bog‘lanish</span><b class="tel">${TEACHER.tel}</b></div><a class="btn p" href="tel:${TEACHER.tel.replace(/\s/g,'')}">📞 Qo‘ng‘iroq qilish</a></div>`;
+/* telefon: 9 yoki 998 bilan 12 raqam */
+const phoneFmt=v=>{let d=String(v||'').replace(/\D/g,'');if(d.length===9)d='998'+d;return /^998\d{9}$/.test(d)?`+998 ${d.slice(3,5)} ${d.slice(5,8)} ${d.slice(8,10)} ${d.slice(10)}`:''};
+/* ---------- o'qilmagan xabarlar ---------- */
+let seen=null;
+const mySide=()=>me.role==='parent'?'parent':'staff';
+const unread=sid=>{if(!extra?.reads)return 0;const t=Date.parse(extra.reads[sid]||0)||0;return db.messages.filter(m=>m.studentId===sid&&m.from!==mySide()&&Date.parse(m.date)>t).length};
+const totalUnread=()=>me?db.students.reduce((n,x)=>n+unread(x.id),0):0;
+const chatPage=()=>me.role==='parent'?'mychat':'chat';
+function markRead(){
+  if(!me||!extra?.reads||page!==chatPage()||document.hidden)return;
+  const sid=me.role==='parent'?me.id:S.chat;if(!sid||!unread(sid))return;
+  const upto=db.messages.filter(m=>m.studentId===sid).map(m=>m.date).sort((a,b)=>Date.parse(a)-Date.parse(b)).pop();
+  extra.reads[sid]=upto;rpc('fe_chat_read',{p_token:token,p_student:sid,p_upto:upto}).catch(()=>{});render();
+}
+function checkNew(){
+  if(!me)return;
+  const inc=db.messages.filter(m=>m.from!==mySide());
+  if(seen){const fresh_=inc.filter(m=>!seen.has(m.id));
+    if(fresh_.length){const m=fresh_[fresh_.length-1],who=me.role==='parent'?'Markazdan':(byId('students',m.studentId)?.name||'Ota-ona')+' (ota-ona)';
+      toast('💬 '+who+': '+m.text.slice(0,60));$('bell').classList.add('ring');setTimeout(()=>$('bell').classList.remove('ring'),3200);
+      try{if(window.Notification&&Notification.permission==='granted'&&document.hidden)new Notification('Flex Edu — yangi xabar',{body:who+': '+m.text.slice(0,100)})}catch(e){}
+    }}
+  seen=new Set(inc.map(m=>m.id));
+}
+const BELL='<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 8 3 8H3s3-1 3-8M10 20a2 2 0 0 0 4 0"/></svg>';
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const uid=p=>p+'_'+Date.now().toString(36)+Math.random().toString(36).slice(2,7);
+const pad=n=>String(n).padStart(2,'0');
+const today=()=>{const d=new Date();return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate())};
+const thisMonth=()=>today().slice(0,7);
+const timeNow=()=>{const d=new Date();return pad(d.getHours())+':'+pad(d.getMinutes())};
+const MONTHS=['Yanvar','Fevral','Mart','Aprel','May','Iyun','Iyul','Avgust','Sentabr','Oktabr','Noyabr','Dekabr'];
+const mName=m=>MONTHS[+m.slice(5)-1]+' '+m.slice(0,4);
+const fmt=d=>d?d.slice(8,10)+'.'+d.slice(5,7)+'.'+d.slice(0,4):'—';
+const num=n=>String(Math.round(Number(n)||0)).replace(/\B(?=(\d{3})+(?!\d))/g,' ');
+const money=n=>num(n)+' so‘m';
+const DAYS=['Du','Se','Chor','Pay','Ju','Sha','Yak'];
+/* ---------- server ---------- */
+async function rpc(name,args={}){
+  const r=await fetch(SUPABASE_URL+'/rest/v1/rpc/'+name,{method:'POST',headers:{'Content-Type':'application/json',apikey:SUPABASE_KEY},body:JSON.stringify(args)});
+  const j=(await r.json().catch(()=>({})))||{};
+  if(!r.ok||j.error)throw Object.assign(new Error(j.error||j.message||'Server xatosi'),{expired:r.ok&&/Sessiya/.test(j.error||'')});
+  return j;
+}
+function flatten(d){
+  const m=new Map(),add=(k,id,v)=>m.set(k+'\n'+id,JSON.stringify(v));
+  d.stages.forEach(x=>add('stages',x.name,x));
+  ['teachers','accountants','students','groups','exams',...ARR].forEach(k=>d[k].forEach(x=>add(k,x.id,x)));
+  for(const k of ['records','grades','payments'])for(const [sid,o] of Object.entries(d[k]))for(const [key,v] of Object.entries(o)){
+    if(k==='records'&&!v.in&&!v.out&&!v.absent)continue;
+    if(k==='grades'&&v.score==null&&!v.note)continue;
+    add(k,sid+'|'+key,v);
+  }
+  for(const [sid,l] of Object.entries(d.notifications))l.forEach(n=>add('notifications',sid+'|'+n.id,n));
+  return m;
+}
+async function pull(){const d={...empty(),...await rpc('fe_db',{p_token:token})};db=d;base=flatten(d)}
+function save(okText){
+  const next=flatten(db),ops=[];
+  const op=(key,v)=>{const i=key.indexOf('\n');ops.push({kind:key.slice(0,i),id:key.slice(i+1),data:v===null?null:JSON.parse(v)})};
+  next.forEach((v,k)=>{if(base.get(k)!==v)op(k,v)});
+  base.forEach((v,k)=>{if(!next.has(k))op(k,null)});
+  base=next;render();
+  if(!ops.length)return queue;
+  pending++;const t=token;
+  queue=queue.then(async()=>{
+    if(t!==token)return;
+    try{await rpc('fe_save',{p_token:t,p_ops:ops});if(okText)toast(okText);if(pending===1&&ops.some(o=>o.data===null||o.kind==='students'))await pull().then(render)}
+    catch(e){if(e.expired)return logout(e.message);toast('Saqlanmadi: '+e.message,true);await pull().then(render).catch(()=>{})}
+  }).finally(()=>pending--);
+  return queue;
+}
+async function loadExtra(){
+  if(!me||me.role==='accountant')return;
+  const t=token;
+  try{const x=await rpc('fe_extra',{p_token:t});if(t!==token)return;const ch=JSON.stringify(x)!==JSON.stringify(extra);extra=x;if(ch&&!busy())render()}catch(e){}
+}
+async function act(name,args,ok){try{await queue;await rpc(name,{p_token:token,...args});toast(ok);await loadExtra()}catch(e){toast(e.message,true)}}
+/* ---------- UI yordamchilari ---------- */
+let toastT;
+function toast(m,err){const t=$('toast');t.textContent=m;t.className=err?'err':'';clearTimeout(toastT);toastT=setTimeout(()=>t.textContent='',3200)}
+const closeModal=()=>$('modal').innerHTML='';
+let submitFn=null;
+/* maydon: [kalit, nom, tur, qiymat, variantlar] */
+function form(title,fields,onOk,note='',btn='Saqlash'){
+  const F=([k,l,type='text',v='',opts])=>{
+    if(type==='select')return `<label class="f">${esc(l)}<select name="${k}">${opts.map(o=>{const [val,txt]=Array.isArray(o)?o:[o,o];return `<option value="${esc(val)}" ${String(val)===String(v)?'selected':''}>${esc(txt)}</option>`}).join('')}</select></label>`;
+    if(type==='textarea')return `<label class="f">${esc(l)}<textarea name="${k}" rows="4" maxlength="1000">${esc(v)}</textarea></label>`;
+    if(type==='days')return `<div class="f">${esc(l)}<div class="checks">${DAYS.map((d,i)=>`<label><input type="checkbox" name="${k}" value="${i+1}" ${(v||[]).includes(i+1)?'checked':''}> ${d}</label>`).join('')}</div></div>`;
+    if(type==='check')return `<label class="f"><span class="row"><input type="checkbox" name="${k}" ${v?'checked':''}> ${esc(l)}</span></label>`;
+    return `<label class="f">${esc(l)}<input name="${k}" type="${type}" value="${esc(v)}" ${type==='password'?'autocomplete="new-password"':''}></label>`;
+  };
+  $('modal').innerHTML=`<div class="back"><form class="modal" id="mform"><h2>${esc(title)}</h2>${note?`<p class="muted">${esc(note)}</p>`:''}${fields.map(F).join('')}
+    <div class="row" style="justify-content:flex-end"><button type="button" class="btn" data-a="close">Bekor qilish</button><button class="btn p">${esc(btn)}</button></div></form></div>`;
+  submitFn=()=>{
+    const el=$('mform'),v={};
+    for(const [k,,type] of fields){
+      if(type==='days')v[k]=[...el.querySelectorAll(`[name="${k}"]:checked`)].map(i=>+i.value);
+      else if(type==='check')v[k]=el.elements[k].checked;
+      else v[k]=type==='password'?el.elements[k].value:el.elements[k].value.trim();
+    }
+    const msg=onOk(v);
+    if(typeof msg==='string')toast(msg,true);else closeModal();
+  };
+}
+const confirmBox=(title,text,fn,btn='Tasdiqlash')=>form(title,[],fn,text,btn);
+function table(heads,rows,emptyText='Hozircha ma’lumot yo‘q.'){
+  return rows.length?`<div class="tw"><table><thead><tr>${heads.map(h=>`<th>${h}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`:`<div class="empty">${emptyText}</div>`;
+}
+const btn=(a,label,id='',cls='')=>`<button type="button" class="btn ${cls}" data-a="${a}" data-id="${esc(id)}">${label}</button>`;
+const stat=(label,value)=>`<div class="stat"><b>${value}</b><span>${label}</span></div>`;
+const head=(title,actions='')=>`<div class="head"><h1>${title}</h1><div class="row">${actions}</div></div>`;
+const sel=(key,value,opts)=>`<select data-s="${key}">${opts.map(o=>{const [v,t]=Array.isArray(o)?o:[o,o];return `<option value="${esc(v)}" ${String(v)===String(value)?'selected':''}>${esc(t)}</option>`}).join('')}</select>`;
+const inp=(key,type,ph='')=>`<input data-s="${key}" type="${type}" value="${esc(S[key]||'')}" placeholder="${ph}" aria-label="${ph||key}">`;
+const monthSel=()=>`<input data-s="month" type="month" value="${S.month}" aria-label="Oy">`;
+function csv(name,rows){
+  const t='\ufeff'+rows.map(r=>r.map(v=>'"'+String(v??'').replace(/^([=+\-@\t\r])/,"'$1").replace(/"/g,'""')+'"').join(';')).join('\r\n');
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([t],{type:'text/csv;charset=utf-8'}));a.download=name+'-'+today()+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+}
+/* ---------- hisob-kitob ---------- */
+const byId=(k,id)=>db[k].find(x=>x.id===id);
+const groupName=id=>byId('groups',id)?.name||'—';
+const teacherName=id=>byId('teachers',id)?.name||'—';
+const active=s=>s.active!==false;
+const members=gid=>db.students.filter(s=>s.groupId===gid&&active(s));
+const groups=()=>db.groups.filter(g=>!g.archived);
+const feeOfGroup=g=>Number(db.stages.find(x=>x.name===g?.level)?.fee)||Number(g?.fee)||0;
+const feeOf=s=>s.gov?0:feeOfGroup(byId('groups',s.groupId));
+function periods(){const m=new Map();db.stages.forEach(st=>(st.periods||[]).forEach(p=>m.set(p.month,p)));return [...m.values()].sort((a,b)=>a.month.localeCompare(b.month))}
+function period(){const t=today(),p=periods().filter(x=>x.from<=t).sort((a,b)=>a.from.localeCompare(b.from)).pop();return p&&(t<=p.to||thisMonth()<=p.to.slice(0,7))?p:null}
+const payMonth=()=>period()?.month||thisMonth();
+const paidFor=(id,m)=>Number(db.payments[id]?.[m]?.amount||0);
+const debtOf=(s,m=payMonth())=>!active(s)||(s.createdAt||'').slice(0,7)>m?0:Math.max(0,feeOf(s)-paidFor(s.id,m));
+/* barcha to'lov yozuvlari; eski yozuvlarda items bo'lmaydi */
+function payList(){
+  const out=[];
+  for(const [sid,o] of Object.entries(db.payments))for(const [m,p] of Object.entries(o))
+    for(const it of p.items||[{id:'old',amount:p.amount,date:(p.updatedAt||m+'-01').slice(0,10),method:'Naqd'}])out.push({...it,sid,month:m});
+  return out.sort((a,b)=>b.date.localeCompare(a.date));
+}
+const sum=(l,f=x=>x.amount)=>l.reduce((n,x)=>n+Number(f(x)||0),0);
+const scores=(sid,m)=>Object.entries(db.grades[sid]||{}).filter(([d,v])=>d.startsWith(m)&&typeof v.score==='number').map(([,v])=>v.score);
+const avg=a=>a.length?(a.reduce((x,y)=>x+y,0)/a.length).toFixed(1):'—';
+const attendance=(sid,m)=>{const d=Object.entries(db.records[sid]||{}).filter(([k])=>k.startsWith(m)).map(([,v])=>v);return{came:d.filter(r=>r.in).length,missed:d.filter(r=>r.absent).length}};
+const coins=id=>extra?.balances?.[id]??0;
+const center=()=>db.settings.find(x=>x.id==='center')||{id:'center',name:'Flex Edu'};
+const rooms=()=>[...new Set([...String(center().rooms||'1-xona, 2-xona, 3-xona, 4-xona').split(',').map(x=>x.trim()),...groups().map(g=>g.room)].filter(Boolean))];
+const loginTaken=(l,except)=>{l=l.toLowerCase();return l==='fayzullo'||db.teachers.some(u=>u.id!==except&&u.login?.toLowerCase()===l)||db.students.some(u=>u.id!==except&&u.parentLogin?.toLowerCase()===l)};
+/* ================= SAHIFALAR ================= */
+const P={},A={};
+const can=(...r)=>r.includes(me.role);
+const LEAD=['Yangi','Javob bermadi','Qayta bog‘lanish','Sinovga yozildi','Sinovga keldi','O‘qishni boshladi','Guruh yig‘ilmoqda','Ro‘yxatdan o‘chdi','Dars yoqmadi'];
+const EXP=['Maosh','Ijara','Konstovarlar','Kommunal','Reklama','Boshqa'];
+const METHODS=['Naqd','Karta','O‘tkazma'];
+
+/* ----- Statistika ----- */
+P.stats=()=>{
+  const m=S.month,act=db.students.filter(active),pay=payList();
+  const months=[...Array(6)].map((_,i)=>{const d=new Date(+m.slice(0,4),+m.slice(5)-6+i,1);return d.getFullYear()+'-'+pad(d.getMonth()+1)});
+  const data=months.map(x=>({x,i:sum([...pay,...db.income].filter(p=>p.date.startsWith(x))),o:sum(db.expenses.filter(e=>e.date.startsWith(x)))}));
+  const max=Math.max(1,...data.flatMap(d=>[d.i,d.o])),cur=data[5];
+  const absent=act.filter(s=>db.records[s.id]?.[today()]?.absent);
+  return head('Statistika',monthSel())+`<div class="stats">${stat('Faol o‘quvchilar',act.length)}${stat('Guruhlar',groups().length)}${stat('O‘qituvchilar',db.teachers.length)}${stat('Yangi lidlar',db.leads.filter(l=>l.date.startsWith(m)).length)}
+  ${stat('Tushum, so‘m',num(cur.i))}${stat('Xarajat, so‘m',num(cur.o))}${stat('Qarzdorlik, so‘m',num(sum(act,s=>debtOf(s,m))))}${stat('Shu oy ketganlar',db.left.filter(l=>l.date.startsWith(m)).length)}</div>
+  <div class="card"><h2>Oxirgi 6 oy: <span class="pill g">tushum</span> <span class="pill r">xarajat</span></h2><div class="bars">${data.map(d=>`<div><i style="height:${d.i/max*150+2}px" title="${money(d.i)}"></i><i style="height:${d.o/max*150+2}px" title="${money(d.o)}"></i><div class="muted">${MONTHS[+d.x.slice(5)-1].slice(0,3)}</div></div>`).join('')}</div></div>
+  <div class="card"><h2>Bugun kelmaganlar (${absent.length})</h2>${table(['O‘quvchi','Guruh','Telefon'],absent.map(s=>[esc(s.name),esc(groupName(s.groupId)),esc(s.phone||'—')]),'Kelmagan o‘quvchi belgilanmagan.')}</div>`;
+};
+/* ----- Lidlar ----- */
+P.leads=()=>{
+  const q=(S.q||'').toLowerCase(),month=db.leads.filter(l=>!S.all&&!l.date.startsWith(S.month)?false:true);
+  const list=month.filter(l=>(!S.lead||l.status===S.lead)&&(l.name+' '+l.phone).toLowerCase().includes(q));
+  const card=l=>`<div class="card"><h3>${esc(l.name)}</h3><div class="muted">${esc(l.phone)} · ${fmt(l.date)}</div><div>${esc([l.course,l.source].filter(Boolean).join(' · '))}</div>${l.note?`<div class="muted">${esc(l.note)}</div>`:''}
+    <p><select data-lead="${esc(l.id)}" aria-label="Holat">${LEAD.map(x=>`<option ${x===l.status?'selected':''}>${x}</option>`).join('')}</select></p><div class="row">${btn('leadEdit','Tahrirlash',l.id,'s')}${btn('leadToStudent','O‘quvchiga aylantirish',l.id,'s')}${btn('del','O‘chirish','leads:'+l.id,'s d')}</div></div>`;
+  return head('Lidlar',monthSel()+btn('leadAll',S.all?'Faqat tanlangan oy':'Barcha oylar','',S.all?'on':'')+btn('leadEdit','+ Yangi','','p'))+
+  `<div class="stats">${[['','Jami lidlar'],...LEAD.map(x=>[x,x])].map(([k,n])=>`<button class="stat ${(S.lead||'')===k?'on':''}" data-a="leadFilter" data-id="${k}"><b>${k?month.filter(l=>l.status===k).length:month.length}</b><span>${n}</span></button>`).join('')}</div>
+  <div class="row" style="margin-bottom:12px">${inp('q','search','Ism yoki telefon bo‘yicha qidirish')}${btn('view','Kartalar','cards',S.view!=='cols'?'on':'')}${btn('view','Ustunlar','cols',S.view==='cols'?'on':'')}</div>`+
+  (S.view==='cols'?`<div class="kanban">${LEAD.map(x=>`<div><b>${x}</b> <span class="pill">${list.filter(l=>l.status===x).length}</span>${list.filter(l=>l.status===x).map(card).join('')}</div>`).join('')}</div>`
+  :list.length?`<div class="cards">${list.map(card).join('')}</div>`:'<div class="empty">Hozircha lidlar mavjud emas.</div>');
+};
+A.leadAll=()=>{S.all=!S.all;render()};A.leadFilter=id=>{S.lead=id;render()};A.view=id=>{S.view=id;render()};
+A.leadEdit=id=>{const l=byId('leads',id)||{};form(l.id?'Lidni tahrirlash':'Yangi lid',[['name','F.I.Sh.','text',l.name],['phone','Telefon','tel',l.phone],['course','Qiziqqan kurs','text',l.course],['source','Qayerdan eshitgan','text',l.source],['status','Holat','select',l.status||LEAD[0],LEAD],['note','Izoh','textarea',l.note]],v=>{
+  if(!v.name||!v.phone)return 'Ism va telefonni kiriting.';
+  if(l.id)Object.assign(l,v);else db.leads.push({id:uid('ld'),date:today(),...v});save('Saqlandi')})};
+A.leadToStudent=id=>{const l=byId('leads',id);studentForm(null,{name:l.name,phone:l.phone},()=>{l.status='O‘qishni boshladi'})};
+/* ----- umumiy o'chirish ----- */
+A.del=key=>{const [k,...r]=key.split(':'),id=r.join(':');confirmBox('O‘chirish','Rostdan ham o‘chirilsinmi?',()=>{db[k]=db[k].filter(x=>x.id!==id);save('O‘chirildi')},'O‘chirish')};
+
+/* ----- Dars jadvali ----- */
+P.schedule=()=>{
+  const day=Number(S.day),q=(S.q||'').toLowerCase(),admin=me.role==='admin';
+  const all=me.role==='parent'?db.groups.filter(g=>!g.archived):groups();
+  const list=all.filter(g=>g.days?.includes(day)&&g.start&&g.end&&(!S.teacher||g.teacherId===S.teacher)&&(g.name+' '+teacherName(g.teacherId)).toLowerCase().includes(q));
+  const preset=timeNames().map(t=>({start:t.slice(0,5),end:t.slice(-5)})).filter(t=>/^\d\d:\d\d$/.test(t.start)&&/^\d\d:\d\d$/.test(t.end));
+  const times=[...new Set([...preset.map(t=>t.start+'–'+t.end),...list.map(g=>g.start+'–'+g.end)])].sort();
+  const rs=rooms().filter(r=>!S.room||r===S.room);
+  const lesson=g=>{const color=byId('teachers',g.teacherId)?.color;return `<div class="les" style="border-left-color:${esc(/^#[0-9a-f]{6}$/i.test(color)?color:'#2f55c8')}"><b>${esc(teacherName(g.teacherId))}</b><div>${esc(g.name)}</div><div class="muted">${esc(g.start)}–${esc(g.end)}</div><span class="pill">${members(g.id).length}/${g.max||15}</span>${admin?'<div style="margin-top:5px">'+btn('groupEdit','✎ Tahrirlash',g.id,'s')+'</div>':''}</div>`};
+  return head('Dars jadvali',admin?btn('groupEdit','+ Dars / guruh qo‘shish','','p'):'')+
+  `<div class="card scheduleHero"><h2>▦ Dars jadvali</h2><span class="pill">Umumiy o‘quvchilar: ${db.students.filter(active).length}</span><p>Guruhga o‘qituvchi, kun, vaqt va xona biriktirilganda jadval avtomatik yangilanadi.</p></div>
+  <div class="card"><div class="row" style="margin-bottom:14px">${['Dushanba','Seshanba','Chorshanba','Payshanba','Juma','Shanba','Yakshanba'].map((d,i)=>btn('day',d,i+1,day===i+1?'on':'')).join('')}</div>
+  <div class="row" style="margin-bottom:14px">${inp('q','search','Guruh yoki o‘qituvchi')}${sel('room',S.room||'',[['','Barcha xonalar'],...rooms()])}${sel('teacher',S.teacher||'',[['','Barcha o‘qituvchilar'],...db.teachers.map(t=>[t.id,t.name])])}</div>
+  <div class="row" style="justify-content:space-between;margin-bottom:10px"><span class="muted">${rs.length} xona, ${list.length} guruh</span>${btn('full',S.full?'Yopish':'To‘liq ekran','','p')}</div>
+  <div class="${S.full?'full scheduleFull':''}">${S.full?btn('full','✕ Yopish','','p'):''}<div class="tw"><table class="sch"><thead><tr><th>Xona</th>${times.map(t=>`<th>${esc(t)}</th>`).join('')}</tr></thead><tbody>${rs.map(r=>`<tr><th>${esc(r)}</th>${times.map(t=>`<td>${list.filter(g=>g.room===r&&g.start+'–'+g.end===t).map(lesson).join('')}</td>`).join('')}</tr>`).join('')}</tbody></table></div></div>
+  ${list.length?'':'<div class="empty">Tanlangan kunda dars yo‘q.</div>'}</div>`;
+};
+A.day=id=>{S.day=+id;render()};A.full=()=>{S.full=!S.full;render()};
+
+/* ----- O'quvchilar ----- */
+P.students=()=>{
+  const q=(S.q||'').toLowerCase(),f=S.sf||'on',money_=me.role!=='teacher';
+  const filt={all:()=>true,on:active,off:s=>!active(s),gov:s=>s.gov};
+  const list=db.students.filter(s=>filt[f](s)&&(!S.group||s.groupId===S.group)&&(s.name+' '+(s.phone||'')+' '+(s.parentPhone||'')).toLowerCase().includes(q)).sort((a,b)=>a.name.localeCompare(b.name));
+  return head('O‘quvchilar',can('admin','teacher')?btn('importCsv','Import (CSV)')+btn('exportStudents','Excelga')+btn('studentEdit','+ Yangi','','p'):btn('exportStudents','Excelga'))+
+  `<div class="card"><div class="row" style="margin-bottom:10px">${inp('q','search','O‘quvchini izlash')}${sel('group',S.group||'',[['','Barcha guruhlar'],...groups().map(g=>[g.id,g.name])])}
+  ${[['all','Jami'],['on','Faol'],['off','Nofaol'],['gov','Davlat hisobidan']].map(([k,n])=>btn('sf',`${n} (${db.students.filter(filt[k]).length})`,k,f===k?'on':'')).join('')}</div>
+  ${table(['#','Ismi',money_?'Qarz':'O‘rtacha baho','Guruh','Maktab / sinf','Coin','Ota-ona telefoni','Amallar'],list.map((s,i)=>{const d=debtOf(s);return [i+1,`<b>${esc(s.name)}</b>`,
+    money_?(d?`<span class="pill r">${num(d)}</span>`:'<span class="pill g">0</span>'):avg(scores(s.id,thisMonth())),esc(groupName(s.groupId)),esc(s.school||'—'),`<span class="pill a">★ ${coins(s.id)}</span>`,esc(s.parentPhone||s.phone||'—'),
+    (can('admin','teacher')?btn('studentEdit','Tahrirlash',s.id,'s')+' '+btn('studentToggle',active(s)?'Nofaol qilish':'Faollashtirish',s.id,'s')+' '+btn('studentDel','O‘chirish',s.id,'s d'):'')+(can('admin')?' '+btn('payOpen','To‘lov',s.id,'s'):'')]}),'O‘quvchi topilmadi.')}</div>`;
+};
+A.sf=id=>{S.sf=id;render()};
+function studentForm(s,preset={},after){
+  const v=s||preset,gs=db.groups.filter(g=>(!g.archived||g.id===v.groupId)&&(me.role==='admin'||g.teacherId===me.id));
+  form(s?'O‘quvchini tahrirlash':'Yangi o‘quvchi',[['name','F.I.Sh.','text',v.name],['phone','O‘quvchining o‘z telefoni (ixtiyoriy)','tel',v.phone],['school','Maktab / sinf','text',v.school],['groupId','Guruh','select',v.groupId||S.group||'',[['','Guruhsiz'],...gs.map(g=>[g.id,g.name])]],
+    ['parentName','Ota-onasining ismi','text',v.parentName],['parentPhone','Ota-ona telefon raqami (kabinetga shu raqam va o‘quvchi ismi bilan kiradi)','tel',v.parentPhone||'+998 '],
+    ...(me.role==='admin'?[['gov','Davlat hisobidan o‘qiydi (to‘lovsiz)','check',v.gov]]:[])],x=>{
+    if(!x.name)return 'Ismni kiriting.';
+    const tel=phoneFmt(x.parentPhone);if(!tel)return 'Ota-ona telefon raqamini to‘liq kiriting: +998 XX XXX XX XX';
+    const data={...x,parentPhone:tel};
+    const g=byId('groups',data.groupId);data.teacherId=g?g.teacherId:(s?.teacherId||(me.role==='teacher'?me.id:''));
+    if(s?.groupId&&!data.groupId)return confirmLeave(s,data);
+    if(s)Object.assign(s,data);else db.students.push({id:uid('st'),createdAt:new Date().toISOString(),active:true,...data});
+    after?.();save('Saqlandi')});
+}
+const confirmLeave=()=>'Guruhdan chiqarish uchun “Nofaol qilish” yoki guruh ichidagi “Chiqarish” tugmasidan foydalaning (sabab yoziladi).';
+A.studentEdit=id=>studentForm(byId('students',id));
+function leaveForm(s,title,apply){form(title,[['reason','Ketish sababi','select','Vaqti to‘g‘ri kelmadi',['Vaqti to‘g‘ri kelmadi','Narx qimmat','Ko‘chib ketdi','Boshqa markazga o‘tdi','Darslar yoqmadi','Kursni tugatdi','Boshqa']]],v=>{s.leftReason=v.reason;apply();save('Saqlandi')},s.name)}
+A.studentToggle=id=>{const s=byId('students',id);if(!active(s)){s.active=true;delete s.leftReason;return save('Faollashtirildi')}leaveForm(s,'Nofaol qilish',()=>{s.active=false;s.groupId=''})};
+A.studentDel=id=>{const s=byId('students',id);confirmBox('O‘quvchini o‘chirish',s.name+' butunlay o‘chiriladi: davomat, baho va to‘lov tarixi ham. Saqlab qolish uchun “Nofaol qilish”ni tanlang.',()=>{
+  db.students=db.students.filter(x=>x!==s);for(const k of ['records','grades','payments','notifications'])delete db[k][id];db.messages=db.messages.filter(m=>m.studentId!==id);db.feedback=db.feedback.filter(m=>m.studentId!==id);save('O‘chirildi')},'O‘chirish')};
+A.exportStudents=()=>csv('oquvchilar',[['Ismi','Telefon','Maktab','Guruh','Holat',...(me.role==='teacher'?[]:['Qarz'])],...db.students.map(s=>[s.name,s.phone,s.school,groupName(s.groupId),active(s)?'Faol':'Nofaol',...(me.role==='teacher'?[]:[debtOf(s)])])]);
+A.importCsv=()=>{const i=document.createElement('input');i.type='file';i.accept='.csv,.txt';i.onchange=async()=>{
+  const lines=(await i.files[0].text()).replace(/^\ufeff/,'').split(/\r?\n/).filter(x=>x.trim());
+  const rows=lines.map(l=>l.split(l.includes(';')?';':',').map(c=>c.trim().replace(/^"|"$/g,''))).filter(r=>r[0]&&!/^(ism|ismi|f\.i)/i.test(r[0]));
+  confirmBox('Import',rows.length+' ta o‘quvchi qo‘shilsinmi? Ustunlar tartibi: Ism; Ota-ona telefoni; Maktab; Guruh nomi.',()=>{rows.slice(0,500).forEach(([name,phone='',school='',gn=''])=>{const g=groups().find(x=>x.name.toLowerCase()===gn.toLowerCase()&&(me.role==='admin'||x.teacherId===me.id));
+    db.students.push({id:uid('st'),name,phone,parentPhone:phoneFmt(phone),school,groupId:g?.id||'',teacherId:g?.teacherId||(me.role==='teacher'?me.id:''),createdAt:new Date().toISOString(),active:true})});save('Import qilindi')},'Qo‘shish')};i.click()};
+
+/* ----- Guruhlar ----- */
+P.groups=()=>{
+  if(S.open&&byId('groups',S.open))return groupView(byId('groups',S.open));
+  const q=(S.q||'').toLowerCase(),list=db.groups.filter(g=>!!g.archived===!!S.archive&&(g.name+' '+teacherName(g.teacherId)).toLowerCase().includes(q));
+  return head(S.archive?'Arxiv':'Guruhlar',inp('q','search','Guruh yoki o‘qituvchi')+(can('admin','teacher')?btn('groupEdit','+ Yangi guruh','','p'):'')+btn('archive',S.archive?'← Guruhlar':'Arxiv'))+
+  `<div class="card">${table(['#','Guruh','Etap','Ustoz','Dars vaqti','Xona','O‘quvchilar','Amallar'],list.map((g,i)=>[i+1,`<b>${esc(g.name)}</b>`,`<span class="pill">${esc(g.level||'—')}</span>`,esc(me.role==='teacher'?me.name:teacherName(g.teacherId)),
+  g.days?.length?`${g.days.map(d=>DAYS[d-1]).join(', ')}<div class="muted">${esc(g.start)}–${esc(g.end)}</div>`:'—',esc(g.room||'—'),`<span class="pill g">${members(g.id).length}/${g.max||15}</span>`,
+  btn('groupOpen','Ochish',g.id,'s p')+(can('admin','teacher')?' '+btn('groupEdit','Tahrirlash',g.id,'s')+' '+btn('groupArchive',g.archived?'Tiklash':'Arxivlash',g.id,'s')+' '+btn('groupDel','O‘chirish',g.id,'s d'):'')]),'Guruh yo‘q.')}</div>`;
+};
+A.archive=()=>{S.archive=!S.archive;render()};A.groupOpen=id=>{S.open=id;S.tab='mark';page='groups';render()};A.groupBack=()=>{S.open='';render()};A.tab=id=>{S.tab=id;render()};
+A.groupEdit=id=>{const g=byId('groups',id),v=g||{};
+  if(me.role==='admin'&&!db.teachers.length)return toast('Avval “Xodimlar” bo‘limida o‘qituvchi qo‘shing.',true);
+  form(g?'Guruhni tahrirlash':'Yangi guruh',[['name','Guruh nomi','text',v.name],['level','Etap','select',v.level,db.stages.map(s=>s.name)],...(me.role==='admin'?[['teacherId','O‘qituvchi','select',v.teacherId,db.teachers.map(t=>[t.id,t.name])]]:[]),
+    ['days','Dars kunlari','days',v.days||[1,3,5]],['preset','Tayyor dars vaqti','select','',[['','Qo‘lda kiritish'],...timeNames()]],['start','Boshlanishi','time',v.start||'09:00'],['end','Tugashi','time',v.end||'11:00'],['room','Xona','select',v.room||rooms()[0],rooms()],['max','O‘rinlar soni','number',v.max||15]],x=>{
+    if(x.preset){x.start=x.preset.slice(0,5);x.end=x.preset.slice(-5)}delete x.preset;if(!x.name)return 'Guruh nomini kiriting.';if(!x.days.length||!x.start||!x.end||x.end<=x.start)return 'Kun va vaqtni to‘g‘ri kiriting.';
+    x.max=+x.max||15;x.teacherId=x.teacherId||me.id;
+    const clash=groups().find(o=>o.id!==id&&o.room===x.room&&o.days?.some(d=>x.days.includes(d))&&x.start<o.end&&x.end>o.start);
+    if(clash)return 'Bu xona shu vaqtda band: '+clash.name;
+    const teacherClash=groups().find(o=>o.id!==id&&o.teacherId===x.teacherId&&o.days?.some(d=>x.days.includes(d))&&x.start<o.end&&x.end>o.start);
+    if(teacherClash)return 'O‘qituvchi shu vaqtda boshqa guruhda: '+teacherClash.name;
+    if(g){Object.assign(g,x);db.students.forEach(s=>{if(s.groupId===g.id)s.teacherId=x.teacherId})}else db.groups.push({id:uid('gr'),fee:0,...x});save('Saqlandi')});
+};
+A.groupArchive=id=>{const g=byId('groups',id);g.archived=!g.archived;save('Saqlandi')};
+A.groupDel=id=>{const g=byId('groups',id);confirmBox('Guruhni o‘chirish',g.name+' o‘chiriladi. O‘quvchilar saqlanadi.',()=>{db.students.forEach(s=>{if(s.groupId===id){s.leftReason='Guruh yopildi';s.groupId=''}});db.groups=db.groups.filter(x=>x!==g);S.open='';save('O‘chirildi')},'O‘chirish')};
+function groupView(g){
+  const list=members(g.id),staff=can('admin','teacher'),tab=staff?S.tab:'money';
+  const tabs=staff?[['mark','Davomat va baho'],['month','Oylik jadval'],['coin','Coin'],...(me.role==='admin'?[['money','To‘lovlar']]:[])]:[['money','To‘lovlar']];
+  let body='';
+  if(tab==='mark')body=`<div class="row" style="margin-bottom:10px"><input data-s="date" type="date" value="${S.date}" max="${today()}" aria-label="Sana">${btn('allCame','Hammasi keldi',g.id)}</div>`+table(['O‘quvchi','Davomat','Baho (1–10)','Izoh'],list.map(s=>{const r=db.records[s.id]?.[S.date]||{},gr=db.grades[s.id]?.[S.date]||{};return [`<b>${esc(s.name)}</b><div>${btn('unlink','Chiqarish',s.id,'s d')}</div>`,
+    `${btn('mark','Keldi',s.id+':in','s '+(r.in?'on':''))} ${btn('mark','Ketdi',s.id+':out','s '+(r.out?'on':''))} ${btn('mark','Yo‘q',s.id+':no','s '+(r.absent?'p':''))}<div class="muted">${esc(r.in||'')}${r.out?' – '+esc(r.out):''}</div>`,
+    [1,2,3,4,5,6,7,8,9,10].map(n=>`<button class="score ${gr.score===n?'on':''}" data-a="score" data-id="${esc(s.id)}:${n}">${n}</button>`).join(''),`<input data-note="${esc(s.id)}" value="${esc(gr.note||'')}" maxlength="200" aria-label="Izoh">`]}),'Guruhda o‘quvchi yo‘q.');
+  else if(tab==='month')body=`<div class="row" style="margin-bottom:10px">${monthSel()}<span class="pill">Guruh o‘rtachasi: ${avg(list.flatMap(s=>scores(s.id,S.month)))}</span></div>`+monthGrid(list);
+  else if(tab==='coin')body=list.length?`<div class="row" style="margin-bottom:10px">${btn('coinForm','Coin berish / ayirish',g.id,'p')}</div>`+table(['O‘quvchi','Balans'],list.map(s=>[esc(s.name),`<span class="pill a">★ ${coins(s.id)}</span>`])):'<div class="empty">Guruhda o‘quvchi yo‘q.</div>';
+  else body=table(['O‘quvchi','Narx',mName(S.month)+' to‘lovi','Qarz','Amallar'],list.map(s=>[esc(s.name),money(feeOf(s)),money(paidFor(s.id,S.month)),debtOf(s,S.month)?`<span class="pill r">${num(debtOf(s,S.month))}</span>`:'<span class="pill g">0</span>',btn('payOpen','To‘lov',s.id,'s g')+(debtOf(s,S.month)?' '+btn('notify','Eslatma',s.id,'s'):'')]),'Guruhda o‘quvchi yo‘q.');
+  return head(esc(g.name),btn('groupBack','← Guruhlar')+(staff?btn('studentAdd','+ O‘quvchi',g.id,'p')+btn('addExisting','Ro‘yxatdan qo‘shish',g.id):''))+
+  `<p class="muted">${esc(g.level)} · ${esc(g.room||'')} · ${(g.days||[]).map(d=>DAYS[d-1]).join(', ')} ${esc(g.start||'')}–${esc(g.end||'')}</p><div class="row" style="margin-bottom:10px">${tabs.map(([k,n])=>btn('tab',n,k,tab===k?'on':'')).join('')}</div><div class="card">${body}</div>`;
+}
+function monthGrid(list){
+  const m=S.month,n=new Date(+m.slice(0,4),+m.slice(5),0).getDate();
+  const days=[...Array(n)].map((_,i)=>m+'-'+pad(i+1)).filter(d=>list.some(s=>db.records[s.id]?.[d]||db.grades[s.id]?.[d]));
+  return table(['O‘quvchi',...days.map(d=>d.slice(8)),'Keldi','Yo‘q','O‘rtacha'],list.map(s=>{const a=attendance(s.id,m);return [esc(s.name),...days.map(d=>{const r=db.records[s.id]?.[d]||{},sc=db.grades[s.id]?.[d]?.score;return (r.absent?'<span class="pill r">✕</span>':r.in?'<span class="pill g">✓</span>':'·')+(sc?' '+sc:'')}),a.came,a.missed,avg(scores(s.id,m))]}),'Ma’lumot yo‘q.').replace('<table>','<table class="att">');
+}
+A.studentAdd=id=>{S.group=id;studentForm(null,{groupId:id})};
+A.addExisting=id=>{const g=byId('groups',id),free=db.students.filter(s=>!s.groupId&&(me.role==='admin'||s.teacherId===me.id));
+  if(!free.length)return toast('Guruhsiz o‘quvchi yo‘q.',true);
+  form('Guruhga qo‘shish',[['s','O‘quvchi','select',free[0].id,free.map(s=>[s.id,s.name])]],v=>{Object.assign(byId('students',v.s),{groupId:id,teacherId:g.teacherId,active:true});save('Qo‘shildi')})};
+A.unlink=id=>{const s=byId('students',id);leaveForm(s,'Guruhdan chiqarish',()=>{s.groupId=''})};
+const rec=(sid,d)=>((db.records[sid]??={})[d]??={in:null,out:null});
+A.mark=key=>{const [id,t]=key.split(':'),r=rec(id,S.date);if(t==='in'){r.absent=false;r.in||=timeNow()}else if(t==='no'){r.absent=true;r.in=r.out=null}else if(r.in)r.out||=timeNow();else return toast('Avval “Keldi”ni belgilang.',true);save()};
+A.allCame=gid=>{members(gid).forEach(s=>{const r=rec(s.id,S.date);if(!r.absent)r.in||=timeNow()});save('Belgilandi')};
+A.score=key=>{const [id,n]=key.split(':'),g=((db.grades[id]??={})[S.date]??={});g.score=g.score===+n?null:+n;save()};
+A.coinForm=gid=>form('Coin berish',[['s','O‘quvchi','select','',members(gid).map(s=>[s.id,s.name])],['a','Coin (ayirish uchun minus)','number',10],['w','Sabab','text']],v=>{if(!+v.a)return 'Miqdorni kiriting.';act('fe_coin',{p_student:v.s,p_amount:Math.trunc(+v.a),p_reason:v.w},'Saqlandi')});
+
+/* ----- Davomat (umumiy) ----- */
+P.attendance=()=>{
+  const g=byId('groups',S.group)||groups()[0];
+  if(!g)return head('Davomat')+'<div class="empty">Guruh yo‘q.</div>';
+  return head('Davomat',`<select data-s="group" aria-label="Guruh">${groups().map(x=>`<option value="${esc(x.id)}" ${x===g?'selected':''}>${esc(x.name)}</option>`).join('')}</select>`+monthSel()+btn('groupOpen','Belgilash',g.id,'p'))+`<div class="card">${monthGrid(members(g.id))}</div>`;
+};
+/* ----- Chat ----- */
+P.chat=()=>{
+  const q=(S.q||'').toLowerCase(),last=id=>db.messages.filter(m=>m.studentId===id).sort((a,b)=>a.date.localeCompare(b.date)).pop();
+  const list=db.students.filter(s=>s.name.toLowerCase().includes(q)).map(s=>({s,l:last(s.id)})).sort((a,b)=>(unread(b.s.id)>0)-(unread(a.s.id)>0)||(b.l?.date||'').localeCompare(a.l?.date||'')||a.s.name.localeCompare(b.s.name));
+  const s=byId('students',S.chat);
+  return head('Ota-ona bilan chat')+`<div class="chat"><div class="card">${inp('q','search','Suhbatlarni qidirish')}<div class="list">${list.map(({s:x,l})=>`<button class="${x===s?'on':''}" data-a="chat" data-id="${esc(x.id)}">${unread(x.id)?`<span class="pill r">${unread(x.id)} yangi</span>`:''}<b>${esc(x.name)}</b><div class="muted">${esc(l?.text.slice(0,34)||'Xabar yo‘q')}</div></button>`).join('')||'<div class="empty">O‘quvchi yo‘q.</div>'}</div></div>
+  <div class="card">${s?chatBox(s.id,s.name):'<div class="empty">Suhbatni tanlang.</div>'}</div></div>`;
+};
+function chatBox(sid,title){
+  const mine=me.role==='parent'?'parent':'staff';
+  return `<h2>${esc(title)}</h2><div class="msgs" id="msgs">${db.messages.filter(m=>m.studentId===sid).sort((a,b)=>a.date.localeCompare(b.date)).map(m=>`<div class="msg ${m.from===mine?'me':''}">${esc(m.text)}<small>${esc(m.from==='parent'?'Ota-ona':m.author||'Markaz')} · ${fmt(m.date.slice(0,10))}</small></div>`).join('')||'<div class="empty">Hali xabar yo‘q.</div>'}</div>
+  <div class="row"><input id="chatText" style="flex:1" maxlength="1000" placeholder="Xabar yozing…" aria-label="Xabar">${btn('send','Yuborish',sid,'p')}</div>`;
+}
+A.chat=id=>{S.chat=id;render();const m=$('msgs');if(m)m.scrollTop=m.scrollHeight};
+A.send=sid=>{const t=$('chatText').value.trim();if(!t)return;$('chatText').value='';db.messages.push({id:sid+'|'+uid('m'),studentId:sid,from:me.role==='parent'?'parent':'staff',author:me.name,text:t,date:new Date().toISOString()});save();const m=$('msgs');if(m)m.scrollTop=m.scrollHeight};
+/* ----- To'lov ----- */
+P.payments=()=>{
+  const q=(S.q||'').toLowerCase(),f=S.pf||'all',nm=id=>byId('students',id)?.name||'—';
+  const pays=payList().filter(p=>p.date.startsWith(S.month)&&nm(p.sid).toLowerCase().includes(q)).map(p=>({...p,kind:'s'}));
+  const inc=db.income.filter(p=>p.date.startsWith(S.month)&&(p.note||'').toLowerCase().includes(q)).map(p=>({...p,kind:'o'}));
+  const list=(f==='s'?pays:f==='o'?inc:[...pays,...inc]).sort((a,b)=>b.date.localeCompare(a.date));
+  return head('To‘lov olish',btn('exportPay','Excelga chiqarish')+btn('payPick','To‘lov olish','','p')+btn('incomeAdd','Boshqa kirim'))+
+  `<div class="stats">${stat('Tushum, so‘m',num(sum(pays)+sum(inc)))}${stat('To‘lovlar soni',pays.length+inc.length)}${stat('O‘quvchi to‘lovlari',num(sum(pays)))}${stat('Boshqa kirimlar',num(sum(inc)))}${METHODS.map(m=>stat(m,num(sum([...pays,...inc].filter(p=>p.method===m))))).join('')}</div>
+  <div class="card"><div class="row" style="margin-bottom:10px">${[['all','Barchasi'],['s','O‘quvchi to‘lovlari'],['o','Boshqa kirimlar']].map(([k,n])=>btn('pf',n,k,f===k?'on':'')).join('')}${monthSel()}${inp('q','search','To‘lovni izlash')}</div>
+  ${table(['Sana','O‘quvchi / izoh','Summa','Turi','Guruh','Oy uchun','Chek','Oluvchi',''],list.map(p=>p.kind==='s'?[fmt(p.date),esc(nm(p.sid)),`<b>${num(p.amount)}</b>`,esc(p.method),esc(groupName(byId('students',p.sid)?.groupId)),mName(p.month),esc(p.receipt||'—'),esc(p.by||'—'),btn('receipt','Chek',p.sid+':'+p.month+':'+p.id,'s')+' '+btn('payCancel','Bekor qilish',p.sid+':'+p.month+':'+p.id,'s d')]
+   :[fmt(p.date),esc(p.note),`<b>${num(p.amount)}</b>`,esc(p.method),'—','—','—',esc(p.by||'—'),btn('del','O‘chirish','income:'+p.id,'s d')]),'Bu oyda to‘lov yo‘q.')}</div>`;
+};
+A.pf=id=>{S.pf=id;render()};
+A.payPick=()=>{const l=db.students.filter(active).sort((a,b)=>a.name.localeCompare(b.name));if(!l.length)return toast('O‘quvchi yo‘q.',true);
+  form('Kimdan to‘lov olinadi?',[['s','O‘quvchi','select',l[0].id,l.map(s=>[s.id,s.name+' · qarz '+num(debtOf(s))])]],v=>{setTimeout(()=>A.payOpen(v.s))},'','Davom etish')};
+A.payOpen=id=>{const s=byId('students',id),m=payMonth();
+  form('To‘lov qabul qilish',[['month','Qaysi oy uchun','month',m],['amount','Summa (so‘m)','number',debtOf(s,m)||''],['method','To‘lov turi','select','Naqd',METHODS]],v=>{
+    const a=Math.round(+v.amount);if(!(a>0)||!v.month)return 'Summa va oyni kiriting.';
+    const p=((db.payments[id]??={})[v.month]??={amount:0});
+    p.items??=p.amount?[{id:'old',amount:p.amount,date:(p.updatedAt||v.month+'-01').slice(0,10),method:'Naqd'}]:[];
+    p.items.push({id:uid('p'),amount:a,method:v.method,date:today(),by:me.name,receipt:String(Date.now()).slice(-8)});
+    p.amount=sum(p.items);p.updatedAt=new Date().toISOString();p.studentName=s.name;save('To‘lov qabul qilindi: '+money(a))},s.name+' · narx '+money(feeOf(s))+' · qarz '+money(debtOf(s,m)),'Qabul qilish')};
+const findPay=key=>{const [sid,m,id]=key.split(':');return {sid,m,id,p:db.payments[sid][m],it:payList().find(x=>x.sid===sid&&x.month===m&&x.id===id)}};
+A.payCancel=key=>{const {sid,m,id,p,it}=findPay(key);confirmBox('To‘lovni bekor qilish',money(it.amount)+' bekor qilinadi va “O‘chirilganlar”da qoladi.',()=>{
+  p.items=(p.items||[]).filter(x=>x.id!==id);if(!p.items.length)delete db.payments[sid][m];else p.amount=sum(p.items);save('Bekor qilindi')},'Bekor qilinsin')};
+A.receipt=key=>{const {sid,m,it}=findPay(key),s=byId('students',sid);const w=window.open('','_blank');if(!w)return toast('Brauzer yangi oynani blokladi.',true);
+  w.document.write(`<meta charset="utf-8"><title>Chek</title><body style="font:14px monospace;max-width:300px;margin:auto"><h3>${esc(center().name)}</h3><p>Chek № ${esc(it.receipt||'—')}<br>Sana: ${fmt(it.date)}<br>O‘quvchi: ${esc(s?.name)}<br>Oy: ${mName(m)}<br>Turi: ${esc(it.method)}<br><b>Summa: ${money(it.amount)}</b><br>Qabul qildi: ${esc(it.by||'—')}</p><p>${esc(center().phone||'')}</p>`);w.document.close();w.print()};
+A.incomeAdd=()=>form('Boshqa kirim',[['note','Izoh','text'],['amount','Summa','number'],['method','Turi','select','Naqd',METHODS],['date','Sana','date',today()]],v=>{if(!v.note||!(+v.amount>0))return 'Izoh va summani kiriting.';db.income.push({id:uid('in'),...v,amount:+v.amount,by:me.name});save('Saqlandi')});
+A.exportPay=()=>csv('tolovlar',[['Sana','O‘quvchi / izoh','Summa','Turi','Oy'],...payList().filter(p=>p.date.startsWith(S.month)).map(p=>[p.date,byId('students',p.sid)?.name,p.amount,p.method,p.month]),...db.income.filter(p=>p.date.startsWith(S.month)).map(p=>[p.date,p.note,p.amount,p.method,''])]);
+
+/* ----- Xarajatlar va Kassa ----- */
+P.expenses=()=>{
+  const l=db.expenses.filter(e=>e.date.startsWith(S.month)&&(!S.cat||e.category===S.cat)).sort((a,b)=>b.date.localeCompare(a.date));
+  return head('Xarajatlar',monthSel()+sel('cat',S.cat||'',[['','Barcha turlar'],...EXP])+btn('expenseAdd','+ Xarajat','','p'))+
+  `<div class="stats">${stat('Jami, so‘m',num(sum(l)))}${EXP.map(c=>stat(c,num(sum(l.filter(e=>e.category===c))))).join('')}</div><div class="card">${table(['Sana','Turi','Xodim / izoh','Summa','To‘lov turi',''],l.map(e=>[fmt(e.date),esc(e.category),esc([e.teacherId&&teacherName(e.teacherId),e.note].filter(Boolean).join(' · ')||'—'),`<b>${num(e.amount)}</b>`,esc(e.method),btn('del','O‘chirish','expenses:'+e.id,'s d')]),'Bu oyda xarajat yo‘q.')}</div>`;
+};
+A.expenseAdd=()=>form('Yangi xarajat',[['category','Turi','select','Boshqa',EXP],['teacherId','Xodim (maosh bo‘lsa)','select','',[['','—'],...db.teachers.map(t=>[t.id,t.name])]],['amount','Summa','number'],['method','To‘lov turi','select','Naqd',METHODS],['date','Sana','date',today()],['note','Izoh','text']],v=>{if(!(+v.amount>0)||!v.date)return 'Summa va sanani kiriting.';db.expenses.push({id:uid('ex'),...v,amount:+v.amount,by:me.name});save('Saqlandi')});
+P.cash=()=>{
+  const ins=[...payList(),...db.income],outs=db.expenses,bal=m=>sum(ins.filter(x=>!m||x.method===m))-sum(outs.filter(x=>!m||x.method===m));
+  const moves=[...ins.map(x=>({d:x.date,t:x.sid?byId('students',x.sid)?.name||'To‘lov':x.note,a:+x.amount,m:x.method})),...outs.map(x=>({d:x.date,t:x.category+(x.note?' · '+x.note:''),a:-x.amount,m:x.method}))].filter(x=>x.d.startsWith(S.month)).sort((a,b)=>b.d.localeCompare(a.d));
+  return head('Kassa',monthSel())+`<div class="stats">${stat('Kassada jami, so‘m',num(bal()))}${METHODS.map(m=>stat(m,num(bal(m)))).join('')}${stat('Oy kirimi',num(sum(moves.filter(x=>x.a>0),x=>x.a)))}${stat('Oy chiqimi',num(-sum(moves.filter(x=>x.a<0),x=>x.a)))}</div>
+  <div class="card">${table(['Sana','Tavsif','Turi','Summa'],moves.map(x=>[fmt(x.d),esc(x.t),esc(x.m),`<span class="pill ${x.a>0?'g':'r'}">${x.a>0?'+':'−'}${num(Math.abs(x.a))}</span>`]),'Harakat yo‘q.')}</div>`;
+};
+/* ----- Qarzdorliklar ----- */
+P.debts=()=>{
+  const m=S.month,q=(S.q||'').toLowerCase(),only=!S.paid;
+  const rows=groups().filter(g=>(!S.teacher||g.teacherId===S.teacher)&&(g.name+' '+teacherName(g.teacherId)+' '+members(g.id).map(s=>s.name).join(' ')).toLowerCase().includes(q)).map(g=>({g,d:sum(members(g.id),s=>debtOf(s,m)),n:members(g.id).filter(s=>debtOf(s,m)).length})).filter(x=>only?x.d>0:x.d===0);
+  const total=sum(db.students,s=>debtOf(s,m));
+  return head(`${MONTHS[+m.slice(5)-1]} qarzdorligi: ${money(total)}`,monthSel()+btn('notifyAll','Barcha qarzdorlarga eslatma','','p')+btn('exportDebts','Excelga'))+
+  `<div class="card"><div class="row" style="margin-bottom:10px">${inp('q','search','Guruh, ustoz yoki o‘quvchi')}${sel('teacher',S.teacher||'',[['','Barcha ustozlar'],...db.teachers.map(t=>[t.id,t.name])])}${btn('paidFilter','Faqat qarzdorlar','',only?'on':'')}${btn('paidFilter','Qarzi yo‘qlar','1',only?'':'on')}</div>
+  ${table(['#','Qarzdorlik','Guruh','Ustoz','Qarzdorlar',''],rows.map((x,i)=>[i+1,`<span class="pill r">${num(x.d)}</span>`,`<b>${esc(x.g.name)}</b>`,esc(teacherName(x.g.teacherId)),x.n+' / '+members(x.g.id).length,btn('debtOpen','Ochish',x.g.id,'s')]),'Ro‘yxat bo‘sh.')}</div>
+  <p class="muted">Qarzdorlik etap narxi bo‘yicha hisoblanadi. Narx “Narx va to‘lov davri” bo‘limida qo‘yiladi.</p>`;
+};
+A.paidFilter=id=>{S.paid=!!id;render()};A.debtOpen=id=>{const m=S.month;go('groups');S.open=id;S.tab='money';S.month=m;render()};
+function note(s,m){(db.notifications[s.id]??=[]).unshift({id:uid('nt'),month:m,amount:debtOf(s,m),message:`Hurmatli ota-ona! ${s.name} uchun ${mName(m)} oyi bo‘yicha ${money(debtOf(s,m))} qarzdorlik mavjud. Iltimos, to‘lovni amalga oshiring.`,date:new Date().toISOString(),read:false})}
+A.notify=id=>{note(byId('students',id),S.month);save('Eslatma yuborildi')};
+A.notifyAll=()=>{const l=db.students.filter(s=>debtOf(s,S.month));if(!l.length)return toast('Qarzdor yo‘q.',true);confirmBox('Eslatma yuborish',l.length+' nafar qarzdorning kabinetiga (va ulangan bo‘lsa Telegramiga) xabar yuboriladi.',()=>{l.forEach(s=>note(s,S.month));save('Yuborildi')},'Yuborish')};
+A.exportDebts=()=>csv('qarzdorlar',[['O‘quvchi','Guruh','Telefon','Qarz'],...db.students.filter(s=>debtOf(s,S.month)).map(s=>[s.name,groupName(s.groupId),s.phone,debtOf(s,S.month)])]);
+/* ----- Narx va to'lov davri ----- */
+P.prices=()=>head('Narx va to‘lov davri',btn('stageAdd','+ Etap')+btn('periodAdd','+ To‘lov davri','','p'))+
+  `<div class="card"><h2>Etaplar bo‘yicha oylik narx</h2>${table(['Etap','Oylik narx','Guruhlar',''],db.stages.map(s=>[`<b>${esc(s.name)}</b>`,s.fee?money(s.fee):'<span class="pill a">belgilanmagan</span>',groups().filter(g=>g.level===s.name).length,btn('stagePrice','Narx qo‘yish',s.name,'s')+(db.groups.some(g=>g.level===s.name)?'':' '+btn('stageDel','O‘chirish',s.name,'s d'))]))}</div>
+  <div class="card"><h2>To‘lov davrlari</h2><p class="muted">Hozirgi to‘lov oyi: <b>${mName(payMonth())}</b></p>${table(['Oy','Boshlanishi','Tugashi','Holat',''],periods().reverse().map(p=>[mName(p.month),fmt(p.from),fmt(p.to),period()?.month===p.month?(today()>p.to?'<span class="pill r">Muddati tugagan</span>':'<span class="pill g">Joriy</span>'):p.from>today()?'<span class="pill a">Kutilmoqda</span>':'<span class="pill">Yakunlangan</span>',btn('periodDel','O‘chirish',p.month,'s d')]),'Davr belgilanmagan — kalendar oyi ishlatiladi.')}</div>`;
+A.stagePrice=n=>{const s=db.stages.find(x=>x.name===n);form(n+' etapi narxi',[['fee','Oylik narx (so‘m)','number',s.fee||'']],v=>{if(+v.fee<0||v.fee==='')return 'Summani kiriting.';s.fee=+v.fee;db.groups.forEach(g=>{if(g.level===n)g.fee=0});save('Narx saqlandi')})};
+A.stageAdd=()=>form('Yangi etap',[['name','Etap nomi','text']],v=>{if(!v.name||db.stages.some(x=>x.name.toLowerCase()===v.name.toLowerCase()))return 'Nom bo‘sh yoki band.';db.stages.push({name:v.name,fee:0,periods:periods()});save('Qo‘shildi')});
+A.stageDel=n=>confirmBox('Etapni o‘chirish',n+' o‘chirilsinmi?',()=>{db.stages=db.stages.filter(x=>x.name!==n);save('O‘chirildi')},'O‘chirish');
+const setPeriods=l=>{db.stages.forEach(s=>s.periods=l.map(p=>({...p})));save('Davr saqlandi')};
+A.periodAdd=()=>{const m=thisMonth(),last=new Date(+m.slice(0,4),+m.slice(5),0).getDate();form('To‘lov davri',[['month','Qaysi oy uchun','month',m],['from','Boshlanishi','date',m+'-01'],['to','Tugashi','date',m+'-'+pad(last)]],v=>{
+  if(!v.month||!v.from||!v.to||v.to<v.from)return 'Sanalarni to‘g‘ri kiriting.';const o=periods().filter(p=>p.month!==v.month);
+  if(o.some(p=>v.from<=p.to&&v.to>=p.from))return 'Boshqa davr bilan ustma-ust tushyapti.';if(o.some(p=>(p.month<v.month)!==(p.from<v.from)))return 'Oylar va sanalar tartibi mos emas.';
+  setPeriods([...o,v].sort((a,b)=>a.month.localeCompare(b.month)).slice(-24))})};
+A.periodDel=m=>confirmBox('Davrni o‘chirish','To‘lovlar o‘chmaydi.',()=>setPeriods(periods().filter(p=>p.month!==m)),'O‘chirish');
+/* ----- Umumiy hisobot ----- */
+function report(){
+  const m=S.month,act=db.students.filter(active),ex=db.expenses.filter(e=>e.date.startsWith(m));
+  const salary=sum(db.teachers,t=>Math.max(0,(+t.salary||0)-sum(ex.filter(e=>e.category==='Maosh'&&e.teacherId===t.id))));
+  return [['O‘quvchilar soni',act.length],['Kurs to‘lovidan qarzdorlik',sum(act,s=>debtOf(s,m))],['Ish haqidan qarzdorlik',salary],['Tushum',sum([...payList(),...db.income].filter(p=>p.date.startsWith(m)))],['Jami xarajatlar',sum(ex)],...EXP.map(c=>[c,sum(ex.filter(e=>e.category===c))])];
+}
+P.report=()=>head('Umumiy hisobot',monthSel()+btn('exportReport','Excel','','g'))+`<div class="card"><h2>${esc(center().name)} · ${mName(S.month)}</h2>${table(['Ko‘rsatkich','Qiymat'],report().map(([k,v])=>[k,`<b>${num(v)}</b>`]))}</div><p class="muted">Ish haqi qarzi “Xodimlar”dagi oylik maosh va “Maosh” xarajatlari farqidan hisoblanadi.</p>`;
+A.exportReport=()=>csv('hisobot-'+S.month,[['Ko‘rsatkich','Qiymat'],...report()]);
+/* ----- Bayram, imtihon, yangilik ----- */
+P.holidays=()=>head('Bayram va dam olish kunlari',me.role==='admin'?btn('holidayAdd','+ Yangi','','p'):'')+`<div class="card">${table(['Sana','Nomi',''],[...db.holidays].sort((a,b)=>a.date.localeCompare(b.date)).map(h=>[fmt(h.date),esc(h.name),me.role==='admin'?btn('del','O‘chirish','holidays:'+h.id,'s d'):'']),'Bayram kunlari kiritilmagan.')}</div>`;
+A.holidayAdd=()=>form('Yangi bayram kuni',[['name','Nomi','text'],['date','Sana','date']],v=>{if(!v.name||!v.date)return 'Nomi va sanasini kiriting.';db.holidays.push({id:uid('hd'),...v});save('Saqlandi')});
+P.exams=()=>head('Imtihonlar',me.role==='admin'?btn('examAdd','+ Imtihon','','p'):'')+`<div class="card">${table(['Imtihon','Sana','Guruh',''],[...db.exams].sort((a,b)=>b.date.localeCompare(a.date)).map(e=>[`<b>${esc(e.name)}</b>`,fmt(e.date)+(e.date>=today()?' <span class="pill a">kutilmoqda</span>':''),esc(e.groupId?groupName(e.groupId):'Barcha guruhlar'),me.role==='admin'?btn('del','O‘chirish','exams:'+e.id,'s d'):'']),'Imtihon belgilanmagan.')}</div>`;
+A.examAdd=()=>form('Imtihon belgilash',[['name','Nomi','text'],['date','Sana','date'],['groupId','Guruh','select','',[['','Barcha guruhlar'],...groups().map(g=>[g.id,g.name])]]],v=>{if(!v.name||!v.date)return 'Nomi va sanasini kiriting.';db.exams.push({id:uid('em'),...v});save('Saqlandi')});
+const CATS=['E’lon','Yangilik','Tadbir'];
+P.news=()=>{const q=(S.q||'').toLowerCase(),l=[...db.news].reverse().filter(n=>(!S.cat||n.category===S.cat)&&(n.title+n.text).toLowerCase().includes(q));
+  return head('Yangiliklar',me.role==='admin'?btn('newsAdd','+ Yangilik qo‘shish','','p'):'')+`<div class="row" style="margin-bottom:12px">${inp('q','search','Qidirish')}${sel('cat',S.cat||'',[['','Barcha turlar'],...CATS])}</div>`+
+  (l.map(n=>`<div class="card"><h2>${esc(n.title)}</h2><span class="pill">${esc(n.category)}</span> <span class="muted">${fmt(n.date)}</span><p style="white-space:pre-wrap">${esc(n.text)}</p>${me.role==='admin'?btn('del','O‘chirish','news:'+n.id,'s d'):''}</div>`).join('')||'<div class="empty">Yangilik yo‘q.</div>')};
+A.newsAdd=()=>form('Yangilik qo‘shish',[['title','Sarlavha','text'],['category','Turi','select','E’lon',CATS],['text','Matn','textarea'],['tg','Telegramga ham yuborish (ulangan ota-onalarga)','check']],v=>{if(!v.title)return 'Sarlavhani kiriting.';db.news.push({id:uid('nw'),date:today(),...v,tg:v.tg?'true':''});save('E’lon qilindi')});
+/* ----- Taklif va shikoyat ----- */
+const FST=['Kutilmoqda','Jarayonda','Hal qilingan'];
+P.feedback=()=>{const l=[...db.feedback].reverse().filter(f=>(!S.ft||f.type===S.ft)&&(!S.fs||f.status===S.fs));
+  return head('Taklif va shikoyatlar',sel('ft',S.ft||'',[['','Barcha turlar'],'Taklif','Shikoyat'])+sel('fs',S.fs||'',[['','Barcha holatlar'],...FST]))+`<div class="stats">${stat('Jami',db.feedback.length)}${FST.map(s=>stat(s,db.feedback.filter(f=>f.status===s).length)).join('')}</div>
+  <div class="card">${table(['Sana','O‘quvchi','Turi','Matn','Holat'],l.map(f=>[fmt(f.date.slice(0,10)),esc(byId('students',f.studentId)?.name||'—'),esc(f.type),`<div style="white-space:pre-wrap;max-width:360px">${esc(f.text)}</div>`,`<select data-fb="${esc(f.id)}" aria-label="Holat">${FST.map(s=>`<option ${s===f.status?'selected':''}>${s}</option>`).join('')}</select>`]),'Hech qanday taklif topilmadi.')}</div>`};
+/* ----- Ketganlar, o'chirilganlar ----- */
+P.left=()=>{const l=[...db.left].reverse().filter(x=>(x.name||'').toLowerCase().includes((S.q||'').toLowerCase())&&(!S.group||x.groupId===S.group)&&(!S.dan||x.date>=S.dan)&&(!S.gacha||x.date<=S.gacha));
+  const why={};l.forEach(x=>why[x.reason]=(why[x.reason]||0)+1);
+  return head('Ketib qolgan o‘quvchilar')+`<div class="stats">${stat('Jami',l.length)}${Object.entries(why).map(([k,v])=>stat(esc(k),v)).join('')}</div><div class="card"><div class="row" style="margin-bottom:10px">${inp('q','search','O‘quvchi ismi')}${sel('group',S.group||'',[['','Barcha guruhlar'],...db.groups.map(g=>[g.id,g.name])])}${inp('dan','date','Dan')}${inp('gacha','date','Gacha')}</div>
+  ${table(['Sana','O‘quvchi','Guruh','Sabab'],l.map(x=>[fmt(x.date),esc(x.name),esc(x.group),esc(x.reason)]),'Hali hech kim guruhni tark etmagan.')}</div>`};
+P.deleted=()=>head('O‘chirilganlar')+`<div class="card">${table(['Sana','Turi','Nomi','Izoh','Summa'],[...db.deleted].reverse().map(x=>[fmt(x.date),{payment:'To‘lov',expenses:'Xarajat',income:'Kirim'}[x.type]||'—',esc(x.title),esc(x.note||'—'),num(x.amount)]),'O‘chirilgan yozuv yo‘q.')}</div>`;
+/* ----- Xodimlar, sovg'a, kabinet, sozlama ----- */
+P.staff=()=>head('Xodimlar',btn('staffEdit','+ Yangi o‘qituvchi','teachers:','p')+btn('go','Maoshlar','salaries')+btn('go','Xodim davomati','staffAttendance')+btn('go','Jarimalar','staffFines')+btn('go','Arxiv','staffArchive')+btn('go','Lavozimlar','positions'))+
+  `<div class="card">${table(['#','Ismi','Soha','Maosh','Aktiv o‘quvchilari','Fan','Telefon','Amallar'],[...db.teachers.map(x=>({...x,kind:'teachers'}))].filter(x=>!x.archived).map((t,i)=>[i+1,`<span style="color:${esc(/^#[0-9a-f]{6}$/i.test(t.color)?t.color:'#64748b')}">●</span> <b>${esc(t.name)}</b>`,t.kind==='teachers'?'O‘qituvchi':'Buxgalter',money(t.salary||0),db.students.filter(s=>active(s)&&groups().some(g=>g.teacherId===t.id&&g.id===s.groupId)).length+' ta',esc(t.subject||'—'),esc(t.phone||'—'),btn('staffEdit','Tahrirlash',t.kind+':'+t.id,'s')+' '+btn('staffArchiveToggle','Arxiv',t.kind+':'+t.id,'s')+' '+btn('staffDel','O‘chirish',t.kind+':'+t.id,'s d')]),'Xodimlar yo‘q.')}</div>`;
+A.staffEdit=key=>{const [k,id]=key.split(':'),u=byId(k,id),v=u||{};form((u?'Tahrirlash: ':'Yangi ')+(k==='teachers'?'o‘qituvchi':'buxgalter'),[['name','F.I.Sh.','text',v.name],['login','Login','text',v.login],['pass',u?'Yangi parol (ixtiyoriy)':'Parol (kamida 6 belgi)','password'],['phone','Telefon','tel',v.phone],...(k==='teachers'?[['subject','Fan','select',v.subject||'',[['','Tanlanmagan'],...subjectNames()]],['salary','Oylik maosh','number',v.salary],['color','Jadvaldagi rang','color',v.color||'#2f55c8']]:[])],x=>{
+  if(!x.name||!x.login||(!u&&!x.pass))return 'Ism, login va parolni kiriting.';if(x.pass&&x.pass.length<6)return 'Parol kamida 6 belgi.';if(loginTaken(x.login,id))return 'Bu login band.';
+  const {pass,...d}=x;Object.assign(d,pass?creds(pass):{});if(u)Object.assign(u,d);else db[k].push({id:uid(k==='teachers'?'tc':'ac'),...d});save('Saqlandi')})};
+A.staffDel=key=>{const [k,id]=key.split(':');if(k==='teachers'&&groups().some(g=>g.teacherId===id))return toast('Avval uning guruhlarini boshqa o‘qituvchiga o‘tkazing.',true);A.del(key)};
+P.gifts=()=>{const g=extra?.gifts||[];return head('Sovg‘alar (coin evaziga)',btn('giftAdd','+ Sovg‘a','','p')+(g.length&&db.students.length?btn('redeem','Sovg‘a berish'):''))+`<div class="card">${table(['Sovg‘a','Narxi',''],g.map(x=>[esc(x.name),num(x.price)+' coin',btn('giftDel','O‘chirish',x.id,'s d')]),'Hozircha sovg‘a yo‘q.')}</div>`};
+A.giftAdd=()=>form('Yangi sovg‘a',[['n','Nomi','text'],['p','Narxi (coin)','number']],v=>{if(!v.n||!(+v.p>0))return 'Nom va narxni kiriting.';act('fe_gift',{p_id:null,p_name:v.n,p_price:Math.trunc(+v.p)},'Qo‘shildi')});
+A.giftDel=id=>confirmBox('Sovg‘ani o‘chirish','Rostdanmi?',()=>{act('fe_gift',{p_id:id,p_name:null,p_price:null},'O‘chirildi')},'O‘chirish');
+A.redeem=()=>form('Sovg‘a berish',[['s','O‘quvchi','select','',db.students.filter(active).map(s=>[s.id,s.name+' · '+coins(s.id)+' coin'])],['g','Sovg‘a','select','',extra.gifts.map(g=>[g.id,g.name+' · '+g.price])]],v=>{act('fe_coin',{p_student:v.s,p_amount:null,p_reason:null,p_gift:v.g},'Sovg‘a berildi')},'Coin balansdan ayiriladi.','Berildi');
+P.bot=()=>{const bot=extra?.telegram?.bot;return head('Telegram bot va ota-ona kabineti')+`<div class="card"><h2>Telegram bot</h2>${bot?`<p>Bot: <a href="https://t.me/${encodeURIComponent(bot)}" target="_blank" rel="noopener noreferrer">@${esc(bot)}</a></p>`:'<p><span class="pill a">Bot hali sozlanmagan</span></p><p class="muted">@BotFather’da bot oching, tokenini Supabase → Edge Functions → Secrets’ga TELEGRAM_BOT_TOKEN nomi bilan kiriting.</p>'}<p class="muted">Ota-ona kabinetiga kirib “Telegram botga ulanish” tugmasini bosadi. Shundan keyin davomat, to‘lov, eslatma, chat va e’lonlar unga boradi.</p></div>
+  <div class="card"><h2>Ota-ona kabineti</h2><p>Ota-onalarga shu saytning o‘zini yuboring: ular “Ota-ona” bo‘limini tanlab, o‘quvchi kartasiga yozilgan telefon raqami va o‘quvchining ismi bilan kiradi. Parol kerak emas.</p>${location.protocol==='file:'?'<p class="muted">Hozir sayt kompyuterdagi fayldan ochilgan. Havola bo‘lishi uchun uni internetga (hostingga) joylash kerak.</p>':`<p><b>${esc(location.origin+location.pathname)}</b></p>`}</div>`};
+P.settings=()=>{const c=center();return head('Sozlamalar',me.role==='admin'?btn('centerEdit','Markaz ma’lumotlarini o‘zgartirish','','p')+btn('password','Parolimni o‘zgartirish'):'')+`<div class="card">${table(['Maydon','Qiymat'],[['Nomi',c.name],['Tavsif',c.about],['Telefon',c.phone],['Qo‘shimcha telefon',c.phone2],['Manzil',c.address],['Telegram',c.telegram],['Instagram',c.instagram],['Xonalar',rooms().join(', ')]].map(([k,v])=>[k,esc(v||'—')]))}</div>`};
+A.centerEdit=()=>{const c=center();form('Markaz ma’lumotlari',[['name','Nomi','text',c.name],['about','Qisqacha tavsif','textarea',c.about],['phone','Telefon','tel',c.phone],['phone2','Qo‘shimcha telefon','tel',c.phone2],['address','Manzil','text',c.address],['telegram','Telegram','text',c.telegram],['instagram','Instagram','text',c.instagram],['rooms','Xonalar (vergul bilan)','text',rooms().join(', ')]],v=>{Object.assign(center(),v);if(!db.settings.some(x=>x.id==='center'))db.settings.push({id:'center',...v});save('Saqlandi')})};
+A.password=()=>form('Parolni o‘zgartirish',[['a','Yangi parol (kamida 8 belgi)','password'],['b','Takrorlang','password']],v=>{if(v.a.length<8||v.a.length>72)return 'Parol 8–72 belgi bo‘lsin.';if(v.a!==v.b)return 'Parollar mos emas.';rpc('fe_change_admin_password',{p_token:token,p_password:v.a}).then(()=>logout('Parol o‘zgardi. Yangi parol bilan kiring.')).catch(e=>toast(e.message,true))});
+/* ================= OTA-ONA KABINETI ================= */
+const kid=()=>db.students[0];
+P.home=()=>{const s=kid();if(!s)return '<div class="empty">Ma’lumot topilmadi.</div>';
+  const g=byId('groups',s.groupId),a=attendance(s.id,S.month),notes=(db.notifications[s.id]||[]).filter(n=>!n.read),tg=extra?.telegram||{};
+  const days=[...new Set([...Object.keys(db.records[s.id]||{}),...Object.keys(db.grades[s.id]||{})])].filter(d=>d.startsWith(S.month)).sort().reverse();
+  const ex=db.exams.filter(e=>e.date>=today());
+  return head(esc(s.name),monthSel())+(unread(s.id)?`<div class="card alert"><b>💬 Markazdan ${unread(s.id)} ta yangi xabar bor</b>${btn('go','O‘qish','mychat','p')}</div>`:'')+contactCard()+notes.map(n=>`<div class="card" style="border-color:var(--red)">${esc(n.message)}<p>${btn('read','O‘qildi',n.id,'s')}</p></div>`).join('')+
+  `<div class="stats">${stat('Keldi (kun)',a.came)}${stat('Kelmadi',a.missed)}${stat('O‘rtacha baho',avg(scores(s.id,S.month)))}${stat('Coin',coins(s.id))}</div>
+  <div class="card"><h2>Guruh</h2>${g?`<b>${esc(g.name)}</b> <span class="pill">${esc(g.level)}</span><p class="muted">${(g.days||[]).map(d=>DAYS[d-1]).join(', ')} ${esc(g.start||'')}–${esc(g.end||'')} ${esc(g.room||'')}</p>`:'<p class="muted">Hali guruhga biriktirilmagan.</p>'}${ex.map(e=>`<p><span class="pill a">Imtihon</span> ${esc(e.name)} — ${fmt(e.date)}</p>`).join('')}</div>
+  <div class="card"><h2>Davomat va baholar</h2>${table(['Sana','Keldi','Ketdi','Baho','Izoh'],days.map(d=>{const r=db.records[s.id]?.[d]||{},v=db.grades[s.id]?.[d]||{};return [fmt(d),r.absent?'<span class="pill r">Kelmadi</span>':esc(r.in||'—'),esc(r.out||'—'),v.score||'—',esc(v.note||'—')]}),'Bu oyda yozuv yo‘q.')}</div>
+  <div class="card"><h2>Telegram bot</h2><p class="muted">${tg.linked?'Ulangan. Xabarlar Telegram’ga keladi.':'Davomat va to‘lov xabarlarini Telegram’da oling.'}</p>${tg.bot?btn('tgLink',tg.linked?'Yana bir telefonni ulash':'Telegram botga ulanish','','p'):'<p class="muted">Bot hali sozlanmagan.</p>'}</div>`};
+A.read=id=>{db.notifications[kid().id].find(n=>n.id===id).read=true;save()};
+A.tgLink=async()=>{try{const {code}=await rpc('fe_tg_code',{p_token:token});$('modal').innerHTML=`<div class="back"><div class="modal"><h2>Telegram botga ulanish</h2><p class="muted">Havola 30 daqiqa ishlaydi. Uni boshqalarga yubormang.</p><p class="row"><a class="btn p" href="https://t.me/${encodeURIComponent(extra.telegram.bot)}?start=${encodeURIComponent(code)}" target="_blank" rel="noopener noreferrer">Telegram’ni ochish</a>${btn('close','Yopish')}</p></div></div>`}catch(e){toast(e.message,true)}};
+P.mypay=()=>{const s=kid(),m=payMonth(),p=period();return head('To‘lovlar')+`<div class="stats">${stat(mName(m)+' narxi',num(feeOf(s)))}${stat('To‘langan',num(paidFor(s.id,m)))}${stat('Qarz',num(debtOf(s,m)))}${p?stat('To‘lov muddati',fmt(p.to)):''}</div><div class="card">${table(['Sana','Oy','Summa','Turi'],payList().map(x=>[fmt(x.date),mName(x.month),money(x.amount),esc(x.method)]),'Hali to‘lov yo‘q.')}</div>`};
+P.rating=()=>head('Guruh reytingi')+`<div class="card">${table(['O‘rin','O‘quvchi','Baho','Coin'],(extra?.rating||[]).map((r,i)=>[['🥇','🥈','🥉'][i]||i+1,r.me?`<b>${esc(r.name)} (siz)</b>`:esc(r.name),r.avg??'—',num(r.coins)]),'Reyting uchun guruhga biriktirilgan bo‘lish kerak.')}</div>`;
+P.mycoins=()=>{const n=coins(me.id);return head('Coin va sovg‘alar',`<span class="pill a">★ ${n}</span>`)+`<div class="cards" style="margin-bottom:14px">${(extra?.gifts||[]).map(g=>`<div class="card"><h3>🎁 ${esc(g.name)}</h3><b>${num(g.price)} coin</b><p><span class="pill ${n>=g.price?'g':''}">${n>=g.price?'Olish mumkin':'Yana '+(g.price-n)+' coin'}</span></p></div>`).join('')}</div>
+  <div class="card"><p class="muted">Darsga kelgani uchun 5 coin, har bir baho uchun baho miqdorida coin. Sovg‘ani administratordan olasiz.</p>${table(['Sana','Sabab','Coin'],(extra?.history||[]).map(h=>[fmt(h.date),esc(h.reason||'—'),(h.amount>0?'+':'')+Number(h.amount)]),'Qo‘shimcha coin tarixi yo‘q.')}</div>`};
+P.mychat=()=>head('Markaz bilan chat')+contactCard()+`<div class="card">${chatBox(kid().id,kid().name)}</div>`;
+P.myfeedback=()=>head('Taklif va shikoyat',btn('fbAdd','+ Yuborish','','p'))+`<div class="card">${table(['Sana','Turi','Matn','Holat'],[...db.feedback].reverse().map(f=>[fmt(f.date.slice(0,10)),esc(f.type),`<div style="white-space:pre-wrap;max-width:360px">${esc(f.text)}</div>`,`<span class="pill">${esc(f.status)}</span>`]),'Hali yuborilmagan.')}</div>`;
+A.fbAdd=()=>form('Taklif yoki shikoyat',[['type','Turi','select','Taklif',['Taklif','Shikoyat']],['text','Matn','textarea']],v=>{if(!v.text)return 'Matnni yozing.';db.feedback.push({id:kid().id+'|'+uid('f'),studentId:kid().id,from:'parent',status:'Kutilmoqda',date:new Date().toISOString(),...v});save('Yuborildi')});
+
+/* ===== Fanlar, xonalar va dars vaqtlari ===== */
+function listSetting(key,defaults){const v=center()[key];return Array.isArray(v)?v:defaults}
+function setCenterField(key,value){let c=db.settings.find(x=>x.id==='center');if(!c){c={id:'center',name:'Flex Edu'};db.settings.push(c)}c[key]=value;save('Saqlandi')}
+function subjectNames(){return listSetting('subjects',[])}
+function timeNames(){return listSetting('lessonTimes',['08:30 - 10:00','10:15 - 11:45','12:00 - 13:30','13:45 - 15:15','15:30 - 17:00','17:15 - 18:45'])}
+function roomNames(){return String(center().rooms||'1-xona, 2-xona, 3-xona, 4-xona').split(',').map(x=>x.trim()).filter(Boolean)}
+function editList(kind,index){
+ const list=kind==='subjects'?subjectNames():kind==='lessonTimes'?timeNames():roomNames();
+ const title=kind==='subjects'?'Fan':kind==='lessonTimes'?'Dars vaqti':'Xona';
+ const old=index===''?null:list[+index];
+ const fields=kind==='lessonTimes'?[['start','Boshlanishi','time',old?.slice(0,5)||'08:30'],['end','Tugashi','time',old?.slice(-5)||'10:00']]:[['name','Nomi','text',old||'']];
+ form((old?'Tahrirlash: ':'Yangi: ')+title,fields,v=>{
+  if(kind==='lessonTimes'&&(!v.start||!v.end||v.end<=v.start))return 'Vaqtni to‘g‘ri kiriting.';
+  const n=kind==='lessonTimes'?v.start+' - '+v.end:v.name;
+  if(!n)return 'Nomini kiriting.';if(list.some((x,i)=>x.toLowerCase()===n.toLowerCase()&&(index===''||i!==+index)))return 'Bu qiymat mavjud.';
+  const next=[...list];if(old)next[+index]=n;else next.push(n);
+  if(old&&kind==='subjects')db.teachers.forEach(t=>{if(t.subject===old)t.subject=n});
+  if(old&&kind==='rooms')db.groups.forEach(g=>{if(g.room===old)g.room=n});
+  setCenterField(kind,kind==='rooms'?next.join(', '):next);
+ });
+}
+A.listEdit=key=>{const [kind,index]=key.split(':');editList(kind,index??'')};
+A.listDel=key=>{const [kind,idx]=key.split(':');const list=kind==='subjects'?subjectNames():kind==='lessonTimes'?timeNames():roomNames();const old=list[+idx];if(kind==='rooms'&&db.groups.some(g=>g.room===old))return toast('Bu xona guruhga biriktirilgan.',true);if(kind==='subjects'&&db.teachers.some(t=>t.subject===old))return toast('Bu fan o‘qituvchiga biriktirilgan.',true);confirmBox('O‘chirish',old+' o‘chirilsinmi?',()=>setCenterField(kind,kind==='rooms'?list.filter((_,i)=>i!==+idx).join(', '):list.filter((_,i)=>i!==+idx)),'O‘chirish')};
+function listPage(kind,title,list){
+ const q=(S.q||'').toLowerCase();
+ return head(title,btn('listEdit','+ Yangi',kind+':','p'))+`<div class="card"><div class="row" style="margin-bottom:12px">${inp('q','search','Qidirish...')}</div>${table(['#','Nomi','Amallar'],list.map((x,i)=>({x,i})).filter(o=>o.x.toLowerCase().includes(q)).map(({x,i})=>[i+1,'<b>'+esc(x)+'</b>'+(kind==='subjects'?'<div class="muted">'+db.students.filter(s=>active(s)&&db.teachers.some(t=>t.subject===x&&groups().some(g=>g.teacherId===t.id&&g.id===s.groupId))).length+' ta o‘quvchi</div>':''),btn('listEdit','Tahrirlash',kind+':'+i,'s')+' '+btn('listDel','O‘chirish',kind+':'+i,'s d')]),'Hali qo‘shilmagan.')}</div>`;
+}
+P.subjects=()=>listPage('subjects','Fanlar',subjectNames());
+P.lessonTimes=()=>listPage('lessonTimes','Dars vaqtlari',timeNames());
+P.roomList=()=>listPage('rooms','Xonalar',roomNames());
+A.staffArchiveToggle=key=>{const [k,id]=key.split(':'),t=byId(k,id);if(!t)return;confirmBox('Arxiv',t.name+' holati o‘zgartirilsinmi?',()=>{t.archived=!t.archived;save('Saqlandi')})};
+P.staffArchive=()=>head('Xodimlar arxivi',btn('go','← Xodimlar','staff'))+`<div class="card">${table(['Ism','Amal'],['teachers'].flatMap(k=>db[k].filter(t=>t.archived).map(t=>[esc(t.name),btn('staffArchiveToggle','Tiklash',k+':'+t.id,'s')])),'Arxiv bo‘sh.')}</div>`;
+P.salaries=()=>head('Maoshlar',btn('go','← Xodimlar','staff'))+`<div class="card">${table(['Xodim','Oylik maosh','Amal'],db.teachers.map(t=>[esc(t.name),money(t.salary),btn('staffEdit','Tahrirlash','teachers:'+t.id,'s')]),'Xodim yo‘q.')}</div>`;
+/* Xodim davomat va jarimalar markaz sozlamalarida saqlanadi. */
+function staffLog(){return center().staffLog||[]}
+function staffFine(){return center().staffFines||[]}
+function staffEntry(kind){
+ const fine=kind==='staffFines';
+ const list=db.teachers.filter(t=>!t.archived);
+ if(!list.length)return toast('Avval xodim qo‘shing.',true);
+ form(fine?'Jarima qo‘shish':'Xodim davomati',[['id','Xodim','select','',list.map(t=>[t.id,t.name])],['date','Sana','date',today()],...(fine?[['amount','Summa','number']]:[['status','Holat','select','Keldi',['Keldi','Kelmadi','Kechikdi']]]),['note','Izoh','text']],v=>{
+ if(!v.id||!v.date||(fine&&!(+v.amount>0)))return 'Ma’lumotlarni to‘ldiring.';
+ const arr=fine?staffFine():staffLog();arr.push({...v,entryId:uid('st')});setCenterField(kind,arr);
+ });
+}
+A.staffLogAdd=()=>staffEntry('staffLog');A.staffFineAdd=()=>staffEntry('staffFines');
+function staffLogPage(fine){const list=fine?staffFine():staffLog();return head(fine?'Jarimalar':'Xodim davomati',btn(fine?'staffFineAdd':'staffLogAdd','+ Yangi','','p')+btn('go','← Xodimlar','staff'))+`<div class="card">${table(['Sana','Xodim',fine?'Summa':'Holat','Izoh'],[...list].reverse().map(x=>[fmt(x.date),esc(db.teachers.find(t=>t.id===x.id)?.name||'—'),fine?money(x.amount):esc(x.status),esc(x.note||'—')]),'Yozuv yo‘q.')}</div>`}
+P.staffAttendance=()=>staffLogPage(false);P.staffFines=()=>staffLogPage(true);
+P.positions=()=>head('Lavozimlar',btn('go','← Xodimlar','staff'))+`<div class="card">${table(['Lavozim','Xodimlar soni'],[['O‘qituvchi',db.teachers.filter(t=>!t.archived).length]],'')}</div>`;
+/* ================= QOBIQ ================= */
+const MENU={
+ admin:[['Asosiy',['stats','Statistika'],['leads','Lidlar'],['schedule','Dars jadvali'],['students','O‘quvchilar'],['groups','Guruhlar'],['chat','Ota-ona bilan chat']],
+  ['Moliya',['payments','To‘lov olish'],['expenses','Xarajatlar'],['debts','Qarzdorliklar'],['cash','Kassa'],['prices','Narx va to‘lov davri'],['report','Umumiy hisobot']],
+  ['Davomat',['attendance','Davomat'],['exams','Imtihonlar'],['holidays','Bayram kunlari'],['left','Ketib qolganlar']],
+  ['Aloqa',['news','Yangiliklar'],['feedback','Taklif va shikoyat'],['bot','Telegram va kabinet'],['gifts','Sovg‘alar']],
+  ['Boshqaruv',['staff','Xodimlar'],['subjects','Fanlar'],['lessonTimes','Dars vaqtlari'],['roomList','Xonalar'],['deleted','O‘chirilganlar'],['settings','Sozlamalar']]],
+ teacher:[['Darslar',['groups','Guruhlarim'],['schedule','Dars jadvali'],['attendance','Davomat'],['students','O‘quvchilarim'],['chat','Ota-ona bilan chat']],['Markaz',['exams','Imtihonlar'],['news','Yangiliklar'],['holidays','Bayram kunlari']]],
+ parent:[['Farzandim',['home','Asosiy'],['mypay','To‘lovlar'],['rating','Reyting'],['mycoins','Coin va sovg‘alar']],['Markaz',['news','Yangiliklar'],['holidays','Bayram kunlari'],['mychat','Chat'],['myfeedback','Taklif va shikoyat']]]
+};
+const ROLE_NAME={admin:'Direktor',teacher:'O‘qituvchi',parent:'Ota-ona'};
+const fresh=()=>({month:thisMonth(),date:today(),day:(new Date().getDay()+6)%7+1,tab:'mark'});
+function badge(k){return k==='chat'||k==='mychat'?totalUnread():k==='debts'?db.students.filter(s=>debtOf(s)).length:k==='feedback'?db.feedback.filter(f=>f.status==='Kutilmoqda').length:k==='home'?(db.notifications[me.id]||[]).filter(n=>!n.read).length:0}
+function render(){
+  if(!me)return;
+  /* qidiruv maydonida kursor yo'qolmasin */
+  const f=document.activeElement,key=f?.dataset?.s,chatVal=$('chatText')?.value,focusChat=f?.id==='chatText';
+  const y=scrollY,side=$('side').scrollTop;
+  $('side').innerHTML=`<div class="brand"><img src="${LOGO}" alt="Flex Edu"></div><div class="who"><span class="av">${esc((me.name||'?').trim().charAt(0).toUpperCase())}</span><div><b>${esc(me.name)}</b><div class="muted">${ROLE_NAME[me.role]}</div></div></div>`+MENU[me.role].map(([h,...items])=>`<h6>${h}</h6>${items.map(([k,n])=>`<button data-a="go" data-id="${k}" class="${page===k?'on':''}">${n}${badge(k)?`<span class="n">${badge(k)}</span>`:''}</button>`).join('')}`).join('')+'<h6></h6><button data-a="logout">⎋ Chiqish</button>';
+  $('side').scrollTop=side;
+  const box=$('msgs'),stick=!box||box.scrollHeight-box.scrollTop-box.clientHeight<60,boxTop=box?.scrollTop||0;
+  $('main').innerHTML=P[page]();
+  const nb=$('msgs');if(nb)nb.scrollTop=stick?nb.scrollHeight:boxTop;
+  const n=totalUnread(),bell=$('bell');bell.classList.remove('hidden');bell.innerHTML=BELL+(n?`<i>${n}</i>`:'');document.title=(n?`(${n}) `:'')+'Flex Edu — o‘quv markaz';
+  setTimeout(markRead,0);
+  if(chatVal&&$('chatText'))$('chatText').value=chatVal;
+  if(focusChat)$('chatText')?.focus();
+  else if(key){const el=$('main').querySelector(`[data-s="${key}"]`);if(el){el.focus();if(el.type==='search'){el.value='';el.value=S[key]||''}}}
+  scrollTo(0,y);
+}
+function go(k){const chat=S.chat;page=k;S={...fresh(),chat};$('side').classList.remove('open');closeModal();render();scrollTo(0,0)}
+A.go=go;A.close=closeModal;A.burger=()=>$('side').classList.toggle('open');A.logout=()=>logout('',true);
+A.bell=()=>{try{if(window.Notification&&Notification.permission==='default')Notification.requestPermission()}catch(e){}
+  const x=db.students.find(s=>unread(s.id));go(chatPage());if(x&&me.role!=='parent'){S.chat=x.id;render()}};
+const saved=()=>{try{return JSON.parse(localStorage.getItem('fe_parent'))}catch(e){return null}};
+const remember=v=>{try{v?localStorage.setItem('fe_parent',JSON.stringify(v)):localStorage.removeItem('fe_parent')}catch(e){}};
+function setRole(r){
+  role=r;const p=r==='parent',u=$('user'),w=$('pass');
+  document.querySelectorAll('[data-role]').forEach(b=>b.classList.toggle('on',b.dataset.role===r));
+  $('userLabel').textContent=p?'Telefon raqam':'Login';$('passLabel').textContent=p?'O‘quvchining ismi':'Parol';
+  u.type=p?'tel':'text';u.placeholder=p?'+998 90 123 45 67':'';u.autocomplete=p?'tel':'username';
+  w.type=p?'text':'password';w.placeholder=p?'Masalan: Vali':'';w.autocomplete=p?'off':'current-password';
+  $('showPass').classList.toggle('hidden',p);u.value='';w.value='';$('loginErr').textContent='';
+}
+function logout(msg='',manual=false){
+  if(token)rpc('fe_logout',{p_token:token}).catch(()=>{});
+  const wasParent=me?.role==='parent';
+  if(manual)remember(null);
+  token=null;me=null;db=empty();base=new Map();extra=null;seen=null;S={};closeModal();$('side').classList.remove('open');$('main').innerHTML='';$('side').innerHTML='';document.title='Flex Edu — o‘quv markaz';
+  $('app').classList.add('hidden');$('login').classList.remove('hidden');$('pass').value='';$('loginErr').textContent=msg;
+  if(wasParent&&!manual)autoLogin();
+}
+let logging=false;
+async function login(){
+  if(logging)return;logging=true;$('loginErr').textContent='';
+  const u=$('user').value.trim(),p=$('pass').value;
+  try{
+    const r=await rpc('fe_login',{p_login:u,p_password:p,p_role:role});
+    if(!['admin','teacher','parent'].includes(r.user.role))throw Error('Bu rol uchun kirish yopilgan.');
+    token=r.token;await queue;await pull();me=r.user;S=fresh();page=MENU[me.role][0][1][0];seen=null;
+    remember(me.role==='parent'?{u,p}:null);
+    $('pass').value='';$('login').classList.add('hidden');$('app').classList.remove('hidden');$('title').textContent=center().name;render();
+    await loadExtra();render();checkNew();
+    if(totalUnread())toast('💬 '+totalUnread()+' ta o‘qilmagan xabar bor');
+    resetIdle();
+  }catch(e){
+    token=null;me=null;if(role==='parent'&&/mos kelmadi/.test(e.message))remember(null);
+    $('loginErr').textContent=e.message==='Failed to fetch'?'Serverga ulanib bo‘lmadi. Internetni tekshiring.':e.message}
+  finally{logging=false}
+}
+function autoLogin(){const v=saved();if(!v)return;setRole('parent');$('user').value=v.u;$('pass').value=v.p;login()}
+const busy=()=>!me||pending||$('modal').innerHTML||(document.activeElement?.id!=='chatText'&&/INPUT|SELECT|TEXTAREA/.test(document.activeElement?.tagName));
+setInterval(async()=>{if(busy())return;try{const t=token,d={...empty(),...await rpc('fe_db',{p_token:t})};if(t!==token||busy())return;const n=flatten(d),sig=x=>JSON.stringify([[...x],d.deleted.length,d.left.length]);
+  if(sig(n)!==sig(base)||db.deleted.length!==d.deleted.length||db.left.length!==d.left.length){db=d;base=n;render();checkNew()}}catch(e){if(e.expired)logout(e.message)}},8000);
+setInterval(loadExtra,30000);
+let idle;function resetIdle(){clearTimeout(idle);if(me&&me.role!=='parent')idle=setTimeout(()=>logout('Uzoq vaqt harakat bo‘lmagani uchun chiqildi.'),30*60*1000)}
+addEventListener('pointerdown',resetIdle);addEventListener('keydown',resetIdle);
+document.addEventListener('click',e=>{
+  const r=e.target.closest('[data-role]');if(r){setRole(r.dataset.role);return}
+  if($('side').classList.contains('open')&&!e.target.closest('[data-a="burger"]')){const sr=$('side').getBoundingClientRect();if(e.clientX>sr.right){$('side').classList.remove('open');return}}
+  if(e.target.classList.contains('back'))return closeModal();
+  const b=e.target.closest('[data-a]');if(b)A[b.dataset.a](b.dataset.id,b);
+});
+document.addEventListener('submit',e=>{e.preventDefault();if(e.target.id==='loginForm')login();else submitFn?.()});
+document.addEventListener('input',e=>{const t=e.target;if(t.dataset.s&&t.type==='search'){S[t.dataset.s]=t.value;render()}});
+document.addEventListener('change',e=>{const t=e.target,d=t.dataset;
+  if(d.s&&t.type!=='search'){if((d.s==='month'||d.s==='date')&&!t.value)return;S[d.s]=t.value;render()}
+  else if(d.lead){byId('leads',d.lead).status=t.value;save('Saqlandi')}
+  else if(d.fb){byId('feedback',d.fb).status=t.value;save('Saqlandi')}
+  else if(d.note){((db.grades[d.note]??={})[S.date]??={}).note=t.value.trim();setTimeout(()=>save('Izoh saqlandi'),200)}
+});
+document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.id==='chatText')A.send(document.querySelector('[data-a="send"]').dataset.id);if(e.key==='Escape')closeModal()});
+document.getElementById('showPass').addEventListener('click',function(){
+ const p=document.getElementById('pass'), visible=p.type==='password';
+ p.type=visible?'text':'password';
+ this.setAttribute('aria-pressed',String(visible));
+ this.setAttribute('aria-label',visible?'Parolni yashirish':'Parolni ko‘rsatish');
+ this.innerHTML=visible?'<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 3l18 18M10 5.2A12 12 0 0 1 12 5c6.5 0 10 7 10 7a19 19 0 0 1-3.4 4.2M6.2 6.2A19 19 0 0 0 2 12s3.5 7 10 7a11 11 0 0 0 4-.8M10 10a3 3 0 0 0 4 4"/></svg>':'<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>';
+});
+document.querySelectorAll('[data-logo]').forEach(i=>i.src=LOGO);
+document.addEventListener('visibilitychange',markRead);
+autoLogin();
+</script>
+</body>
+</html>
